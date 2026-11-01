@@ -1,4 +1,4 @@
-const CACHE='lwct-dictionary-v7-grammar-alphabet';
+const CACHE='lwct-dictionary-v8-expanded-recordings';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['index.html','dictionary-data.json','english-data.json'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
