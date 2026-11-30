@@ -1,4 +1,4 @@
-const CACHE='lwct-dictionary-v10-karaoke-voices';
+const CACHE='lwct-dictionary-v11-female-voices';
 const ROOT=new URL('./',self.location.href);
 const SHELL=['index.html','dictionary-data.json','english-data.json','lwct-enhancements.css','lwct-enhancements.js','reading-library.json'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
