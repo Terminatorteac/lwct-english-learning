@@ -10,18 +10,30 @@ const synth=window.speechSynthesis; const supported=!!(synth&&window.SpeechSynth
 let accent=pref('accent','en-US'),rate=Number(pref('rate','1'))||1, utterance=null, speechId=0, activeStatus=null;
 if(!['en-US','en-GB'].includes(accent))accent='en-US';if(![.5,.75,1,1.25,1.5].includes(rate))rate=1;
 const globalStatus=el('div','', 'lw-status');globalStatus.setAttribute('role','status');globalStatus.setAttribute('aria-live','polite');
-function stop(message='Ses durduruldu.'){speechId++;if(supported)synth.cancel();utterance=null;if(activeStatus)activeStatus.textContent=message;activeStatus=null;}
-function say(text,status=globalStatus){
- text=String(text||'').trim();if(!text)return;if(!supported){status.textContent='Bu tarayıcı sesli okumayı desteklemiyor. Chrome, Edge veya Safari deneyin.';return;}
+let voiceMenu=null, activeFrame=null;
+function englishVoices(){return supported?synth.getVoices().filter(v=>/^en(?:[-_]|$)/i.test(v.lang)):[]}
+function locale(v){return v.lang.replace(/_/g,'-').toLowerCase()}
+function voiceScore(v){const n=v.name.toLowerCase();return (/natural|neural|premium|enhanced|studio|online|google/.test(n)?100:0)+(/microsoft|samantha|daniel|ava|serena|allison/.test(n)?15:0)+(v.localService?0:5)}
+function rankedVoices(){return englishVoices().filter(v=>locale(v)===accent.toLowerCase()).sort((a,b)=>voiceScore(b)-voiceScore(a)||a.name.localeCompare(b.name))}
+function updateVoices(){if(!voiceMenu)return;const selected=pref('voice-'+accent,'auto');voiceMenu.replaceChildren();const auto=el('option','Otomatik · en iyi mevcut ses');auto.value='auto';voiceMenu.append(auto);for(const v of rankedVoices()){const o=el('option',v.name+(v.localService?' · cihaz':' · çevrim içi'));o.value=v.voiceURI;voiceMenu.append(o)}voiceMenu.value=rankedVoices().some(v=>v.voiceURI===selected)?selected:'auto';}
+function selectVoice(){const voices=rankedVoices();return voices.find(v=>v.voiceURI===voiceMenu?.value)||voices[0]||null}
+function clearFrame(){if(activeFrame){activeFrame.classList.remove('lw-karaoke-current');qa('.lw-karaoke-word',activeFrame).forEach(n=>n.classList.remove('lw-karaoke-word'));}qa('.lw-karaoke-translation,.lw-karaoke-word,.lw-karaoke-current').forEach(n=>n.classList.remove('lw-karaoke-translation','lw-karaoke-word','lw-karaoke-current'));activeFrame=null;}
+function stop(message='Ses durduruldu.'){speechId++;if(supported)synth.cancel();utterance=null;clearFrame();if(activeStatus)activeStatus.textContent=message;activeStatus=null;}
+function splitSentences(text,lang='en'){if(typeof Intl.Segmenter==='function')return [...new Intl.Segmenter(lang,{granularity:'sentence'}).segment(text)].map(s=>s.segment.trim()).filter(Boolean);return (text.match(/[^.!?]+[.!?]*|[.!?]+/g)||[text]).map(s=>s.trim()).filter(Boolean)}
+function highlightFrame(frame){clearFrame();if(!frame)return;activeFrame=frame.enNode||null;activeFrame?.classList.add('lw-karaoke-current');for(const n of frame.trNodes||[])n.classList.add('lw-karaoke-translation');if(frame.enNode&&!frame.enNode.closest('[hidden]')){const r=frame.enNode.getBoundingClientRect();if(r.top<80||r.bottom>window.innerHeight-95)frame.enNode.scrollIntoView({block:'center',behavior:'auto'});}}
+function highlightWord(frame,index){if(!frame)return;qa('.lw-karaoke-word').forEach(n=>n.classList.remove('lw-karaoke-word'));const w=frame.words?.find(w=>index>=w.start&&index<w.end)||frame.words?.find(w=>w.start>=index);if(w){w.node.classList.add('lw-karaoke-word');for(const n of w.trNodes||[])n.classList.add('lw-karaoke-word')}}
+function say(input,status=globalStatus){
+ const frames=Array.isArray(input)?input:splitSentences(String(input||'')).map(text=>({text}));if(!frames.length||!frames.some(f=>f.text.trim()))return;
+ if(!supported){status.textContent='Bu tarayıcı sesli okumayı desteklemiyor. Chrome, Edge veya Safari deneyin.';return;}
  stop('');if(typeof stopAlphabet==='function')stopAlphabet();
- const id=++speechId;activeStatus=status;status.textContent='Ses hazırlanıyor…';
- const chunks=text.match(/[^.!?]+[.!?]*|[.!?]+/g)||[text];let index=0;
- const voice=synth.getVoices().find(v=>v.lang.toLowerCase()===accent.toLowerCase())||synth.getVoices().find(v=>v.lang.toLowerCase().startsWith('en'));
- function next(){if(id!==speechId)return;if(index>=chunks.length){utterance=null;status.textContent='Dinleme tamamlandı.';activeStatus=null;return;}
- const u=new SpeechSynthesisUtterance(chunks[index++].trim());utterance=u;u.lang=voice?.lang||accent;if(voice)u.voice=voice;u.rate=rate;
- u.onstart=()=>{if(id===speechId)status.textContent=voice&&voice.lang.toLowerCase()!==accent.toLowerCase()?'Seçilen aksan yok; kullanılabilir İngilizce sesle okunuyor.':'İngilizce ses okunuyor…';};
- u.onend=next;u.onerror=e=>{if(id===speechId){status.textContent='Ses oynatılamadı. Cihazın İngilizce konuşma sesini ve ses seviyesini kontrol edin.';utterance=null;activeStatus=null;}};
- try{synth.speak(u)}catch{status.textContent='Ses başlatılamadı.';}}
+ const voice=selectVoice();if(!voice){updateVoices();status.textContent=(accent==='en-US'?'Amerikan':'İngiliz')+' İngilizcesi konuşma sesi bulunamadı. Cihazınıza bu İngilizce sesi yükleyin veya diğer aksanı seçin. Türkçe sesle okunmayacak.';return;}
+ const id=++speechId;activeStatus=status;status.textContent='Ses hazırlanıyor · '+voice.name;let index=0;
+ function next(){if(id!==speechId)return;if(index>=frames.length){utterance=null;clearFrame();status.textContent='Dinleme tamamlandı · '+voice.name;activeStatus=null;return;}
+ const frame=frames[index++];const u=new SpeechSynthesisUtterance(frame.text);utterance=u;u.lang=voice.lang;u.voice=voice;u.rate=rate;u.pitch=1;
+ u.onstart=()=>{if(id===speechId){highlightFrame(frame);status.textContent='Dinleniyor · '+voice.name+' · '+index+'/'+frames.length;}};
+ u.onboundary=e=>{if(id===speechId&&(!e.name||e.name==='word'))highlightWord(frame,e.charIndex)};
+ u.onend=next;u.onerror=e=>{if(id===speechId){clearFrame();status.textContent='İngilizce ses oynatılamadı ('+e.error+'). Başka bir İngilizce ses seçin veya cihaz ses ayarını kontrol edin.';utterance=null;activeStatus=null;}};
+ try{synth.speak(u)}catch{clearFrame();status.textContent='Ses başlatılamadı.';activeStatus=null;}}
  next();
 }
 function speakButton(text,status=globalStatus,label='🔊 Dinle'){const b=btn(label,()=>say(typeof text==='function'?text():text,status),'outline lw-speak');b.setAttribute('aria-label',label.replace('🔊 ','')+': '+(typeof text==='string'?text.slice(0,100):'İngilizce'));return b}
@@ -33,7 +45,8 @@ function audioControls(text,status=globalStatus){
 function settingSelect(values,selected,label,change){const s=el('select');s.setAttribute('aria-label',label);for(const [value,name] of values){const o=el('option',name);o.value=value;s.append(o)}s.value=selected;s.addEventListener('change',()=>change(s.value));return s}
 const toolbar=el('div',null,'lw-toolbar');
 const settings=el('div',null,'lw-settings');
-settings.append(settingSelect([['en-US','🇺🇸 Amerikan'],['en-GB','🇬🇧 İngiliz']],accent,'İngilizce aksanı',v=>{stop();accent=v;put('accent',v)}),settingSelect([['0.5','0.5×'],['0.75','0.75×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×']],String(rate),'Okuma hızı',v=>{stop();rate=Number(v);put('rate',v)}));
+settings.append(settingSelect([['en-US','🇺🇸 Amerikan'],['en-GB','🇬🇧 İngiliz']],accent,'İngilizce aksanı',v=>{stop();accent=v;put('accent',v);updateVoices()}),settingSelect([['0.5','0.5×'],['0.75','0.75×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×']],String(rate),'Okuma hızı',v=>{stop();rate=Number(v);put('rate',v)}));
+voiceMenu=settingSelect([['auto','Otomatik · en iyi mevcut ses']],'auto','İngilizce konuşma sesi',v=>{stop();put('voice-'+accent,v)});settings.append(voiceMenu);updateVoices();if(supported)synth.addEventListener('voiceschanged',updateVoices);
 const board=btn('▣ Akıllı tahta',()=>setBoard(!document.documentElement.classList.contains('lw-board')),'lw-mode');
 function setBoard(on){document.documentElement.classList.toggle('lw-board',on);board.setAttribute('aria-pressed',String(on));board.textContent=on?'▣ Normal görünüm':'▣ Akıllı tahta';put('board',on?'1':'0')}
 const full=btn('⛶ Tam ekran',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else globalStatus.textContent='Bu cihazda tam ekran desteklenmiyor.'}catch{globalStatus.textContent='Tam ekran açılamadı.'}},'lw-mode');
@@ -81,22 +94,40 @@ function renderNew(panel){
  }).catch(()=>{if(panel.isConnected){status.textContent='Kütüphane yüklenemedi. Bağlantıyı kontrol edin.';panel.append(btn('Yeniden dene',()=>renderNew(panel)))}})
 }
 function openReading(x,reader){
- stop();reader.replaceChildren();const card=el('article',null,'card');card.append(el('small',x.level+' · '+x.category+(x.date?' · '+x.date:'')),el('h2',x.title),el('p',x.trTitle));const status=el('p','','lw-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');card.append(audioControls(x.en,status),status);
+ stop();reader.replaceChildren();const card=el('article',null,'card');card.append(el('small',x.level+' · '+x.category+(x.date?' · '+x.date:'')),el('h2',x.title),el('p',x.trTitle));const status=el('p','','lw-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');const frames=[];card.append(audioControls(()=>frames,status),status);
  const wordInfo=el('div','Bir İngilizce kelimeye dokunarak telaffuzunu ve sözlük bağlantısını aç.','lw-word-info');wordInfo.setAttribute('aria-live','polite');card.append(wordInfo);
  const columns=el('div',null,'story-columns'),english=el('section'),turkish=el('section');english.lang='en';turkish.lang='tr';english.append(el('h3','English'));turkish.append(el('h3','Türkçe'));
- const p=el('p',null,'lw-paragraph');let tokens=x.en.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*|[^A-Za-z]+/g)||[x.en];
- for(const t of tokens){if(!/^[A-Za-z]/.test(t)){p.append(document.createTextNode(t));continue}const b=btn(t,()=>{qa('.lw-token',p).forEach(n=>n.setAttribute('aria-pressed',String(n===b)));wordInfo.replaceChildren(el('strong',t+' '),speakButton(t,status),btn('Sözlükte aç',()=>{stop();if(typeof lookupWord==='function')lookupWord(t.toLowerCase())}));say(t,status);if(typeof loadLocalDictionary==='function'&&typeof localMeanings==='function'){const stamp=t;loadLocalDictionary().then(d=>{if(wordInfo.firstChild?.textContent!==stamp+' ')return;const meanings=localMeanings(t.toLowerCase(),d);if(meanings?.length)wordInfo.append(el('p',meanings.slice(0,4).join(' · ')));else wordInfo.append(el('p','Doğrudan kayıt yok; sözlükte yalın biçimi deneyin.'))}).catch(()=>{})}},'lw-token');b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',t+' kelimesini dinle ve incele');p.append(b)}
- english.append(p);const sentences=x.en.match(/[^.!?]+[.!?]*/g)||[x.en];const sentenceBar=el('div',null,'lw-controls');sentences.forEach((s,i)=>sentenceBar.append(speakButton(s.trim(),status,(i+1)+'. cümleyi dinle')));english.append(sentenceBar);turkish.append(el('p',x.tr));columns.append(english,turkish);card.append(columns);
+ const ens=splitSentences(x.en,'en'),trs=splitSentences(x.tr,'tr');
+ const sentenceBar=el('div',null,'lw-controls');
+ ens.forEach((sentence,i)=>{
+ const p=el('p',null,'lw-paragraph lw-karaoke-sentence');const tp=el('p',ens.length===trs.length?trs[i]:'','lw-karaoke-sentence');const frame={text:sentence,enNode:p,trNodes:ens.length===trs.length?[tp]:[],words:[]};frames.push(frame);
+ let cursor=0;const tokens=sentence.match(/[A-Za-z]+(?:['’-][A-Za-z]+)*|[^A-Za-z]+/g)||[sentence];
+ for(const t of tokens){const start=cursor;cursor+=t.length;if(!/^[A-Za-z]/.test(t)){p.append(document.createTextNode(t));continue}const b=btn(t,()=>{qa('.lw-token',english).forEach(n=>n.setAttribute('aria-pressed',String(n===b)));wordInfo.replaceChildren(el('strong',t+' '),speakButton(t,status),btn('Sözlükte aç',()=>{stop();if(typeof lookupWord==='function')lookupWord(t.toLowerCase())}));say(t,status);if(typeof loadLocalDictionary==='function'&&typeof localMeanings==='function'){const stamp=t;loadLocalDictionary().then(d=>{if(wordInfo.firstChild?.textContent!==stamp+' ')return;const meanings=localMeanings(t.toLowerCase(),d);if(meanings?.length)wordInfo.append(el('p',meanings.slice(0,4).join(' · ')));else wordInfo.append(el('p','Doğrudan kayıt yok; sözlükte yalın biçimi deneyin.'))}).catch(()=>{})}},'lw-token');b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',t+' kelimesini dinle ve incele');p.append(b);frame.words.push({start,end:cursor,node:b});}
+ english.append(p);if(ens.length===trs.length)turkish.append(tp);
+ sentenceBar.append(speakButton(()=>[frame],status,(i+1)+'. cümleyi dinle'));
+ });if(ens.length!==trs.length){const tp=el('p',x.tr,'lw-karaoke-sentence');turkish.append(tp);frames.forEach(f=>f.trNodes=[tp]);}
+ english.append(sentenceBar);columns.append(english,turkish);card.append(el('p','Karaoke: İngilizce okunan cümle ve Türkçe karşılığı birlikte işaretlenir. İngilizce kelime takibi, seçilen sesin kelime zamanlaması desteğine bağlıdır.','helper'),columns);
  const exercise=el('details');exercise.append(el('summary','Okuduğunu anlama · Açık uçlu pratik'),el('p','1. What is the main idea of the text?'),el('p','2. Choose one detail and explain it in your own words.'));const answer=el('textarea');answer.rows=3;answer.placeholder='İngilizce cevabını yaz…';answer.setAttribute('aria-label','İngilizce cevap');exercise.append(answer,el('p','Yanıtlarını metinle karşılaştır. Bu açık uçlu alıştırma otomatik puanlanmaz.'));card.append(exercise);
  if(x.url){const a=el('a','Kaynak haber · '+x.date);a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';card.append(a)}else card.append(el('small','LWCT için özgün kısa eğitim metni · Seviye editoryal öneridir.'));
  reader.append(card);
 }
 function attach(target,text,label){if(!target||!text||target.dataset.lwSpeak===String(text))return;target.dataset.lwSpeak=String(text);const b=speakButton(text,globalStatus,label);target.after(b);}
+function storyFrames(card){
+ const story=typeof storyLibrary!=='undefined'?storyLibrary.find(s=>s.id===selectedStoryId):null;
+ if(!story)return splitSentences(qa('.reading-en',card).map(n=>n.textContent).join(' ')).map(text=>({text}));
+ return story.sentences.map(groups=>{
+ const frame={text:'',enNode:null,trNodes:[],words:[]};
+ groups.forEach((group,i)=>{
+ if(i)frame.text+=' ';const offset=frame.text.length;frame.text+=group.en;
+ const phrase=qa('.reading-phrase',card).find(n=>n.dataset.key===group.id);const tr=qa('.reading-tr [data-key]',card).find(n=>n.dataset.key===group.id);if(!frame.enNode)frame.enNode=phrase?.closest('p')||null;if(tr)frame.trNodes.push(tr);
+ let from=0;qa('.reading-word',phrase||card).filter(n=>n.dataset.key===group.id).forEach(n=>{const token=n.textContent;const j=group.en.indexOf(token,from);if(j<0)return;from=j+token.length;const links=group.links?.[token.toLowerCase().replace(/[^a-z]/g,'')];const trNodes=tr?(links?links.map(k=>tr.querySelector('[data-index="'+k+'"]')).filter(Boolean):[tr]):[];frame.words.push({start:offset+j,end:offset+j+token.length,node:n,trNodes});});
+ });return frame;});
+}
 function enhance(){
  qa('#library-list .word-open strong').forEach(n=>{const row=n.closest('.word-row');if(row&&!row.querySelector('.lw-speak'))row.append(speakButton(n.textContent))});
  qa('.lookup-entry h2,#word-grid .vocab h2,#word-grid .sense-group h2,.collection-card h3,.topic-grid .card h2').forEach(n=>attach(n,n.textContent,'🔊 Kelimeyi dinle'));
  qa('.topic-grid .card>p,.study-example p[lang=en],.study-table td[lang=en],.lookup-sense blockquote').forEach(n=>attach(n,n.textContent,'🔊 Cümleyi dinle'));
- qa('.story-reader .reading-card').forEach(card=>{if(card.querySelector('.lw-audio'))return;const title=card.querySelector('h2');if(title)title.after(audioControls(()=>qa('.reading-en',card).map(n=>n.textContent).join(' ')));const selection=card.querySelector('.reading-selection');if(selection)selection.after(speakButton(()=>card.querySelector('.reading-word.selected')?.textContent||'',globalStatus,'🔊 Seçili kelimeyi dinle'));});
+ qa('.story-reader .reading-card').forEach(card=>{if(card.querySelector('.lw-audio'))return;const title=card.querySelector('h2');if(title)title.after(audioControls(()=>storyFrames(card)));const selection=card.querySelector('.reading-selection');if(selection)selection.after(speakButton(()=>card.querySelector('.reading-word.selected')?.textContent||'',globalStatus,'🔊 Seçili kelimeyi dinle'));});
  const lookup=$q('#lookup');if(lookup&&!$q('#lw-lookup-speak')){const b=speakButton(()=>lookup.value,globalStatus,'🔊 Aranan kelimeyi dinle');b.id='lw-lookup-speak';lookup.parentElement.after(b);}
 }
 if(typeof renderReading==='function'){const oldRender=renderReading;renderReading=function(){oldRender();prepareReading();enhance()};}
@@ -106,6 +137,6 @@ let queued=false;const observer=new MutationObserver(records=>{if(queued||!recor
 document.addEventListener('play',event=>{if(event.target.tagName==='AUDIO'&&supported&&synth.speaking)stop('')},true);
 document.addEventListener('click',e=>{if(e.target.closest('.letter-card'))stop('')},true);
 const readingExplore=qa('.explore-card').find(c=>c.querySelector('h2')?.textContent==='Örnek Metinler');if(readingExplore){const p=readingExplore.querySelector('p');if(p)p.textContent='100 yeni haber ve makale + mevcut masal ve fabllar · Sesli dinleme'}
-const release=$q('.release-label');if(release)release.textContent+=' · LWCT 2.0 · 100 yeni metin · Sesli okuma';
+const release=$q('.release-label');if(release)release.textContent+=' · LWCT 2.2 · İngilizce ses seçimi · Karaoke';
 if(!$q('#reading')?.hidden)prepareReading();enhance();
 })();
