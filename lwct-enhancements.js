@@ -13,9 +13,16 @@ const globalStatus=el('div','', 'lw-status');globalStatus.setAttribute('role','s
 let voiceMenu=null, activeFrame=null;
 function englishVoices(){return supported?synth.getVoices().filter(v=>/^en(?:[-_]|$)/i.test(v.lang)):[]}
 function locale(v){return v.lang.replace(/_/g,'-').toLowerCase()}
-function voiceScore(v){const n=v.name.toLowerCase();return (/natural|neural|premium|enhanced|studio|online|google/.test(n)?100:0)+(/microsoft|samantha|daniel|ava|serena|allison/.test(n)?15:0)+(v.localService?0:5)}
-function rankedVoices(){return englishVoices().filter(v=>locale(v)===accent.toLowerCase()).sort((a,b)=>voiceScore(b)-voiceScore(a)||a.name.localeCompare(b.name))}
-function updateVoices(){if(!voiceMenu)return;const selected=pref('voice-'+accent,'auto');voiceMenu.replaceChildren();const auto=el('option','Otomatik · en iyi mevcut ses');auto.value='auto';voiceMenu.append(auto);for(const v of rankedVoices()){const o=el('option',v.name+(v.localService?' · cihaz':' · çevrim içi'));o.value=v.voiceURI;voiceMenu.append(o)}voiceMenu.value=rankedVoices().some(v=>v.voiceURI===selected)?selected:'auto';}
+// SpeechSynthesisVoice has no gender property: use a conservative allowlist
+// of known female English voice names and explicit female labels.
+function femaleVoice(v){
+ const n=v.name.toLowerCase();
+ if(/\b(?:male|man|guy|david|mark|george|james|daniel|alex|fred|tom|oliver|ryan|brian|arthur|christopher|eric|roger|stewie|davis|jason|tony|andrew)\b/.test(n))return false;
+ return /\b(?:female|zira|jenny|aria|michelle|emma|sonia|libby|maisie|samantha|ava|serena|allison|susan|karen|moira|tessa|fiona|victoria|salli|joanna|kimberly|ivy|kendra|ruth|danielle|nancy|amber|ashley|elizabeth|kate|jessica|jane|sara|sarah|cora|natasha|clara|linda|aria|ana|neerja|priya|monica|stephanie|catherine|martha|heather|grace|emily)\b/.test(n)||/^google (?:us english|uk english female)$/i.test(v.name);
+}
+function voiceScore(v){const n=v.name.toLowerCase();return (/natural|neural|premium|enhanced|studio/.test(n)?200:0)+(/google/.test(n)?95:0)+(/jenny|aria|sonia|libby|emma|ava|samantha|allison|serena/.test(n)?30:0)+(!v.localService?10:0);}
+function rankedVoices(){return englishVoices().filter(femaleVoice).sort((a,b)=>(Number(locale(b)===accent.toLowerCase())-Number(locale(a)===accent.toLowerCase()))||voiceScore(b)-voiceScore(a)||a.name.localeCompare(b.name))}
+function updateVoices(){if(!voiceMenu)return;const selected=pref('female-voice-'+accent,'auto');const voices=rankedVoices();voiceMenu.replaceChildren();const auto=el('option','Otomatik · kadın İngilizce sesi');auto.value='auto';voiceMenu.append(auto);for(const v of voices){const o=el('option',v.name+' · '+v.lang+(/natural|neural|premium|enhanced|studio/i.test(v.name)?' · Doğal':''));o.value=v.voiceURI;voiceMenu.append(o)}voiceMenu.value=voices.some(v=>v.voiceURI===selected)?selected:'auto';}
 function selectVoice(){const voices=rankedVoices();return voices.find(v=>v.voiceURI===voiceMenu?.value)||voices[0]||null}
 function clearFrame(){if(activeFrame){activeFrame.classList.remove('lw-karaoke-current');qa('.lw-karaoke-word',activeFrame).forEach(n=>n.classList.remove('lw-karaoke-word'));}qa('.lw-karaoke-translation,.lw-karaoke-word,.lw-karaoke-current').forEach(n=>n.classList.remove('lw-karaoke-translation','lw-karaoke-word','lw-karaoke-current'));activeFrame=null;}
 function stop(message='Ses durduruldu.'){speechId++;if(supported)synth.cancel();utterance=null;clearFrame();if(activeStatus)activeStatus.textContent=message;activeStatus=null;}
@@ -26,11 +33,11 @@ function say(input,status=globalStatus){
  const frames=Array.isArray(input)?input:splitSentences(String(input||'')).map(text=>({text}));if(!frames.length||!frames.some(f=>f.text.trim()))return;
  if(!supported){status.textContent='Bu tarayıcı sesli okumayı desteklemiyor. Chrome, Edge veya Safari deneyin.';return;}
  stop('');if(typeof stopAlphabet==='function')stopAlphabet();
- const voice=selectVoice();if(!voice){updateVoices();status.textContent=(accent==='en-US'?'Amerikan':'İngiliz')+' İngilizcesi konuşma sesi bulunamadı. Cihazınıza bu İngilizce sesi yükleyin veya diğer aksanı seçin. Türkçe sesle okunmayacak.';return;}
+ const voice=selectVoice();if(!voice){updateVoices();status.textContent='Tanınan kadın İngilizce sesi bulunamadı. Microsoft Edge veya Chrome ile açın ya da cihazınıza İngilizce kadın sesi yükleyin (ör. Jenny, Sonia veya Samantha). Erkek veya Türkçe ses kullanılmayacak.';return;}
  const id=++speechId;activeStatus=status;status.textContent='Ses hazırlanıyor · '+voice.name;let index=0;
  function next(){if(id!==speechId)return;if(index>=frames.length){utterance=null;clearFrame();status.textContent='Dinleme tamamlandı · '+voice.name;activeStatus=null;return;}
  const frame=frames[index++];const u=new SpeechSynthesisUtterance(frame.text);utterance=u;u.lang=voice.lang;u.voice=voice;u.rate=rate;u.pitch=1;
- u.onstart=()=>{if(id===speechId){highlightFrame(frame);status.textContent='Dinleniyor · '+voice.name+' · '+index+'/'+frames.length;}};
+ u.onstart=()=>{if(id===speechId){highlightFrame(frame);status.textContent='Dinleniyor · '+voice.name+' ('+voice.lang+') · '+index+'/'+frames.length;}};
  u.onboundary=e=>{if(id===speechId&&(!e.name||e.name==='word'))highlightWord(frame,e.charIndex)};
  u.onend=next;u.onerror=e=>{if(id===speechId){clearFrame();status.textContent='İngilizce ses oynatılamadı ('+e.error+'). Başka bir İngilizce ses seçin veya cihaz ses ayarını kontrol edin.';utterance=null;activeStatus=null;}};
  try{synth.speak(u)}catch{clearFrame();status.textContent='Ses başlatılamadı.';activeStatus=null;}}
@@ -46,7 +53,7 @@ function settingSelect(values,selected,label,change){const s=el('select');s.setA
 const toolbar=el('div',null,'lw-toolbar');
 const settings=el('div',null,'lw-settings');
 settings.append(settingSelect([['en-US','🇺🇸 Amerikan'],['en-GB','🇬🇧 İngiliz']],accent,'İngilizce aksanı',v=>{stop();accent=v;put('accent',v);updateVoices()}),settingSelect([['0.5','0.5×'],['0.75','0.75×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×']],String(rate),'Okuma hızı',v=>{stop();rate=Number(v);put('rate',v)}));
-voiceMenu=settingSelect([['auto','Otomatik · en iyi mevcut ses']],'auto','İngilizce konuşma sesi',v=>{stop();put('voice-'+accent,v)});settings.append(voiceMenu);updateVoices();if(supported)synth.addEventListener('voiceschanged',updateVoices);
+voiceMenu=settingSelect([['auto','Otomatik · kadın İngilizce sesi']],'auto','İngilizce konuşma sesi',v=>{stop();put('female-voice-'+accent,v)});settings.append(voiceMenu,btn('🔊 Sesi dene',()=>say('Hello! Welcome to your English lesson. Let’s learn together.'),'lw-mode'));updateVoices();if(supported)synth.addEventListener('voiceschanged',updateVoices);
 const board=btn('▣ Akıllı tahta',()=>setBoard(!document.documentElement.classList.contains('lw-board')),'lw-mode');
 function setBoard(on){document.documentElement.classList.toggle('lw-board',on);board.setAttribute('aria-pressed',String(on));board.textContent=on?'▣ Normal görünüm':'▣ Akıllı tahta';put('board',on?'1':'0')}
 const full=btn('⛶ Tam ekran',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else globalStatus.textContent='Bu cihazda tam ekran desteklenmiyor.'}catch{globalStatus.textContent='Tam ekran açılamadı.'}},'lw-mode');
@@ -137,6 +144,6 @@ let queued=false;const observer=new MutationObserver(records=>{if(queued||!recor
 document.addEventListener('play',event=>{if(event.target.tagName==='AUDIO'&&supported&&synth.speaking)stop('')},true);
 document.addEventListener('click',e=>{if(e.target.closest('.letter-card'))stop('')},true);
 const readingExplore=qa('.explore-card').find(c=>c.querySelector('h2')?.textContent==='Örnek Metinler');if(readingExplore){const p=readingExplore.querySelector('p');if(p)p.textContent='100 yeni haber ve makale + mevcut masal ve fabllar · Sesli dinleme'}
-const release=$q('.release-label');if(release)release.textContent+=' · LWCT 2.2 · İngilizce ses seçimi · Karaoke';
+const release=$q('.release-label');if(release)release.textContent+=' · LWCT 2.3 · Kadın İngilizce sesi · Karaoke';
 if(!$q('#reading')?.hidden)prepareReading();enhance();
 })();
