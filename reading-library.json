@@ -1,0 +1,922 @@
+[
+  {
+    "id": "read-1",
+    "level": "A1",
+    "category": "Güncel haber",
+    "title": "Climate talks in Antalya",
+    "trTitle": "Antalya'da iklim görüşmeleri",
+    "en": "In November 2026, people from many countries met in Antalya. They talked about climate change and what countries can do.",
+    "tr": "Kasım 2026'da birçok ülkeden insanlar Antalya'da buluştu. İklim değişikliğini ve ülkelerin neler yapabileceğini konuştular.",
+    "date": "2026-11-09",
+    "url": "https://www.un.org/en/cop31-opens-antalya-can-climate-promises-finally-deliver-results"
+  },
+  {
+    "id": "read-2",
+    "level": "A2",
+    "category": "Güncel haber",
+    "title": "Two spacecraft go to Mars",
+    "trTitle": "İki uzay aracı Mars'a gidiyor",
+    "en": "NASA reported that two ESCAPADE spacecraft used Earth's gravity and their engines to travel toward Mars. Scientists hope to study the planet's environment from two places at once.",
+    "tr": "NASA, iki ESCAPADE uzay aracının Mars'a doğru ilerlemek için Dünya'nın kütle çekimini ve motorlarını kullandığını bildirdi. Bilim insanları gezegenin çevresini aynı anda iki yerden incelemeyi umuyor.",
+    "date": "2026-11",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/"
+  },
+  {
+    "id": "read-3",
+    "level": "B1",
+    "category": "Güncel haber",
+    "title": "Cameras for Titan",
+    "trTitle": "Titan için kameralar",
+    "en": "NASA's Dragonfly team installed and tested seven cameras by the middle of November 2026. The aircraft is being prepared to investigate Titan, Saturn's largest moon. Its cameras will help researchers observe an unfamiliar landscape.",
+    "tr": "NASA'nın Dragonfly ekibi Kasım 2026 ortasına kadar yedi kamerayı kurup test etti. Hava aracı Satürn'ün en büyük uydusu Titan'ı incelemek için hazırlanıyor. Kameraları araştırmacıların yabancı bir manzarayı gözlemlemesine yardımcı olacak.",
+    "date": "2026-11",
+    "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+  },
+  {
+    "id": "read-4",
+    "level": "B2",
+    "category": "Güncel haber",
+    "title": "Contrasting hurricane seasons",
+    "trTitle": "Farklı kasırga mevsimleri",
+    "en": "The WMO reported a quiet Atlantic hurricane season and greater activity in the Pacific in 2026. This contrast is consistent with a strong El Niño, which changes atmospheric conditions across ocean basins. Seasonal patterns do not eliminate the risk of individual dangerous storms.",
+    "tr": "Dünya Meteoroloji Örgütü 2026'da Atlantik'te sakin, Pasifik'te ise daha hareketli bir kasırga mevsimi bildirdi. Bu fark okyanus havzalarındaki atmosfer koşullarını değiştiren güçlü El Niño ile uyumludur. Mevsimsel örüntüler tekil tehlikeli fırtına riskini ortadan kaldırmaz.",
+    "date": "2026-11-30",
+    "url": "https://public.wmo.int/media/news/active-hurricane-season-pacific-contrasts-quiet-atlantic-one"
+  },
+  {
+    "id": "read-5",
+    "level": "C1",
+    "category": "Güncel haber",
+    "title": "A climate reality check",
+    "trTitle": "İklim vaatlerinin gerçeklik kontrolü",
+    "en": "On 18 November, UN reporting described a new initiative to examine whether climate commitments are being fulfilled. Negotiators still disagreed over finance and the transition away from fossil fuels. The initiative highlights the distinction between diplomatic promises and measurable implementation.",
+    "tr": "18 Kasım'da BM haberleri iklim taahhütlerinin yerine getirilip getirilmediğini inceleyen yeni bir girişimi anlattı. Müzakereciler finansman ve fosil yakıtlardan uzaklaşma konusunda anlaşmazlık yaşamaya devam etti. Girişim diplomatik vaatler ile ölçülebilir uygulama arasındaki farkı vurguluyor.",
+    "date": "2026-11-18",
+    "url": "https://news.un.org/en/story/2026/11/1168833"
+  },
+  {
+    "id": "read-6",
+    "level": "C2",
+    "category": "Güncel haber",
+    "title": "Early warning coverage",
+    "trTitle": "Erken uyarı sistemlerinin kapsamı",
+    "en": "According to the WMO's 2026 climate update, 136 countries reported multi-hazard early warning systems in 2025, compared with 56 in 2015. Although this expansion is encouraging, the existence of a system does not by itself demonstrate that warnings reach every vulnerable community. Assessing effectiveness requires attention to communication and response capacity.",
+    "tr": "DMÖ'nün 2026 iklim güncellemesine göre 2015'te 56 ülke birden fazla tehlikeye yönelik erken uyarı sistemi bildirirken 2025'te bu sayı 136'ya ulaştı. Bu genişleme umut verici olsa da sistemin varlığı uyarıların her hassas topluluğa ulaştığını tek başına kanıtlamaz. Etkinliği değerlendirmek iletişim ve müdahale kapasitesine dikkat gerektirir.",
+    "date": "2026-11-09",
+    "url": "https://public.wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
+  },
+  {
+    "id": "read-7",
+    "level": "B1",
+    "category": "Güncel haber",
+    "title": "Water concerns in the Pacific",
+    "trTitle": "Pasifik'te su kaygıları",
+    "en": "A WMO outlook warns that strengthening El Niño may bring less rain to parts of the western Pacific from November to January. Communities with limited water reserves may face additional pressure. Forecasts can help authorities plan before shortages occur.",
+    "tr": "Bir DMÖ öngörüsü güçlenen El Niño'nun Kasım ile Ocak arasında Batı Pasifik'in bazı kesimlerine daha az yağış getirebileceğini belirtiyor. Sınırlı su rezervi olan topluluklar ek baskıyla karşılaşabilir. Tahminler yetkililerin kıtlık ortaya çıkmadan plan yapmasına yardımcı olabilir.",
+    "date": "2026-11",
+    "url": "https://public.wmo.int/media/news/western-pacific-faces-drier-months-el-nino-strengthens"
+  },
+  {
+    "id": "read-8",
+    "level": "B2",
+    "category": "Güncel haber",
+    "title": "Education and climate resilience",
+    "trTitle": "Eğitim ve iklim direnci",
+    "en": "At a COP31 side event on 19 November, the UN in Türkiye presented education as an important part of climate resilience. Schools can develop practical knowledge and skills that communities need to adapt. This approach treats learning as a long-term investment rather than an optional addition.",
+    "tr": "19 Kasım'daki COP31 yan etkinliğinde BM Türkiye eğitimi iklim direncinin önemli bir parçası olarak sundu. Okullar toplulukların uyum için ihtiyaç duyduğu pratik bilgi ve becerileri geliştirebilir. Bu yaklaşım öğrenmeyi isteğe bağlı bir ek yerine uzun vadeli yatırım olarak ele alır.",
+    "date": "2026-11-19",
+    "url": "https://turkiye.un.org/en/326782-cop31-side-event-education-climate-infrastructure-priority-investment-resilient-skilled-and"
+  },
+  {
+    "id": "read-9",
+    "level": "C1",
+    "category": "Güncel haber",
+    "title": "Climate finance and justice",
+    "trTitle": "İklim finansmanı ve adalet",
+    "en": "Before COP31, UN reporting drew attention to the financial constraints faced by indebted countries. Governments with limited resources must balance climate protection against education and health expenditure. The debate illustrates why access to finance matters as much as access to technology.",
+    "tr": "COP31 öncesinde BM haberleri borçlu ülkelerin karşılaştığı mali kısıtlamalara dikkat çekti. Sınırlı kaynaklara sahip hükümetler iklim koruması ile eğitim ve sağlık harcamaları arasında denge kurmalıdır. Tartışma finansmana erişimin teknolojiye erişim kadar önemli olduğunu gösteriyor.",
+    "date": "2026-11-05",
+    "url": "https://www.un.org/en/desa/cop31-explained-whats-at-stake-at-this-years-un-climate-summit"
+  },
+  {
+    "id": "read-10",
+    "level": "A2",
+    "category": "Güncel haber",
+    "title": "A telescope finishes its work",
+    "trTitle": "Bir teleskop görevini tamamlıyor",
+    "en": "NASA reported on 17 November 2026 that the NICER telescope had finished its science operations. It studied the universe from the International Space Station. Data from space instruments can remain useful after observations end.",
+    "tr": "NASA 17 Kasım 2026'da NICER teleskobunun bilimsel çalışmalarını tamamladığını bildirdi. Uluslararası Uzay İstasyonu'ndan evreni inceledi. Uzay araçlarının verileri gözlemler bittikten sonra da yararlı olabilir.",
+    "date": "2026-11-17",
+    "url": "https://www.nasa.gov/directorates/space-operations/space-operations-news/"
+  },
+  {
+    "id": "read-11",
+    "level": "A1",
+    "category": "Günlük yaşam",
+    "title": "A morning routine",
+    "trTitle": "Sabah rutini",
+    "en": "I get up at seven and open the window. I eat breakfast before I go to school. I put my books in my bag.",
+    "tr": "Saat yedide kalkarım ve pencereyi açarım. Okula gitmeden önce kahvaltı ederim. Kitaplarımı çantama koyarım."
+  },
+  {
+    "id": "read-12",
+    "level": "A1",
+    "category": "Günlük yaşam",
+    "title": "At the market",
+    "trTitle": "Pazarda",
+    "en": "Mia buys apples and tomatoes at the market. She asks how much they cost. She pays and puts them in a bag.",
+    "tr": "Mia pazardan elma ve domates alır. Ne kadar olduklarını sorar. Öder ve onları çantaya koyar."
+  },
+  {
+    "id": "read-13",
+    "level": "A1",
+    "category": "Günlük yaşam",
+    "title": "The bus stop",
+    "trTitle": "Otobüs durağı",
+    "en": "Sam waits at the bus stop. His bus arrives at eight. He sits near the window and looks outside.",
+    "tr": "Sam otobüs durağında bekler. Otobüsü sekizde gelir. Pencerenin yanına oturur ve dışarı bakar."
+  },
+  {
+    "id": "read-14",
+    "level": "A1",
+    "category": "Günlük yaşam",
+    "title": "A small kitchen",
+    "trTitle": "Küçük bir mutfak",
+    "en": "There is a table in our kitchen. We cook soup on cold days. My sister washes the bowls after dinner.",
+    "tr": "Mutfağımızda bir masa var. Soğuk günlerde çorba pişiririz. Kız kardeşim yemekten sonra kaseleri yıkar."
+  },
+  {
+    "id": "read-15",
+    "level": "A1",
+    "category": "Günlük yaşam",
+    "title": "The library card",
+    "trTitle": "Kütüphane kartı",
+    "en": "Ali has a library card. He borrows two books on Friday. He returns them the next week.",
+    "tr": "Ali'nin kütüphane kartı var. Cuma günü iki kitap ödünç alır. Ertesi hafta onları geri verir."
+  },
+  {
+    "id": "read-16",
+    "level": "A1",
+    "category": "Coğrafya",
+    "title": "A river in town",
+    "trTitle": "Şehirde bir nehir",
+    "en": "A river runs through our town. There is a bridge over it. People walk beside the water in the evening.",
+    "tr": "Şehrimizden bir nehir geçer. Üzerinde bir köprü vardır. İnsanlar akşam suyun yanında yürür."
+  },
+  {
+    "id": "read-17",
+    "level": "A1",
+    "category": "Coğrafya",
+    "title": "The four seasons",
+    "trTitle": "Dört mevsim",
+    "en": "Spring is warm and flowers grow. Summer is often hot. Autumn brings cooler days, and winter can bring snow.",
+    "tr": "İlkbahar ılıktır ve çiçekler büyür. Yaz genellikle sıcaktır. Sonbahar daha serin günler getirir, kış ise kar getirebilir."
+  },
+  {
+    "id": "read-18",
+    "level": "A1",
+    "category": "Bilim",
+    "title": "The moon at night",
+    "trTitle": "Gece Ay",
+    "en": "The Moon is in the sky. It does not make its own light. We see sunlight that comes back from its surface.",
+    "tr": "Ay gökyüzündedir. Kendi ışığını üretmez. Yüzeyinden yansıyan güneş ışığını görürüz."
+  },
+  {
+    "id": "read-19",
+    "level": "A1",
+    "category": "Bilim",
+    "title": "Plants need water",
+    "trTitle": "Bitkilerin suya ihtiyacı",
+    "en": "A plant needs water and light. I put my plant near the window. I water it when the soil is dry.",
+    "tr": "Bir bitkinin suya ve ışığa ihtiyacı vardır. Bitkimi pencerenin yanına koyarım. Toprak kuruduğunda onu sularım."
+  },
+  {
+    "id": "read-20",
+    "level": "A1",
+    "category": "Spor",
+    "title": "A team game",
+    "trTitle": "Takım oyunu",
+    "en": "We play basketball after class. There are five players on each team on the court. We pass the ball to our friends.",
+    "tr": "Dersten sonra basketbol oynarız. Sahada her takımda beş oyuncu vardır. Topu arkadaşlarımıza pas veririz."
+  },
+  {
+    "id": "read-21",
+    "level": "A1",
+    "category": "Kültür",
+    "title": "A family meal",
+    "trTitle": "Aile yemeği",
+    "en": "On Sunday, we eat together. My father makes rice and my mother makes salad. We talk about our week.",
+    "tr": "Pazar günü birlikte yemek yeriz. Babam pilav, annem salata yapar. Haftamız hakkında konuşuruz."
+  },
+  {
+    "id": "read-22",
+    "level": "A1",
+    "category": "Teknoloji",
+    "title": "My phone",
+    "trTitle": "Telefonum",
+    "en": "I use my phone to call my friends. I charge it at night. I turn it off during the lesson.",
+    "tr": "Arkadaşlarımı aramak için telefonumu kullanırım. Gece şarj ederim. Ders sırasında kapatırım."
+  },
+  {
+    "id": "read-23",
+    "level": "A1",
+    "category": "Çevre",
+    "title": "A clean park",
+    "trTitle": "Temiz bir park",
+    "en": "We take a bag to the park. We put our rubbish in a bin. The park stays clean for everyone.",
+    "tr": "Parka bir çanta götürürüz. Çöplerimizi çöp kutusuna koyarız. Park herkes için temiz kalır."
+  },
+  {
+    "id": "read-24",
+    "level": "A1",
+    "category": "Sağlık",
+    "title": "A glass of water",
+    "trTitle": "Bir bardak su",
+    "en": "After a walk, I drink a glass of water. I sit in the shade on hot days. I feel ready to walk again.",
+    "tr": "Yürüyüşten sonra bir bardak su içerim. Sıcak günlerde gölgede otururum. Tekrar yürümeye hazır hissederim."
+  },
+  {
+    "id": "read-25",
+    "level": "A1",
+    "category": "İş ve ekonomi",
+    "title": "A small shop",
+    "trTitle": "Küçük bir dükkân",
+    "en": "The shop opens at nine. A customer buys bread. The worker gives the customer a receipt.",
+    "tr": "Dükkân dokuzda açılır. Bir müşteri ekmek alır. Çalışan müşteriye fiş verir."
+  },
+  {
+    "id": "read-26",
+    "level": "A2",
+    "category": "Günlük yaşam",
+    "title": "Planning a trip",
+    "trTitle": "Gezi planlamak",
+    "en": "Before a trip, I check the weather and pack suitable clothes. I save the hotel address on my phone. A simple plan helps me enjoy the journey.",
+    "tr": "Geziden önce havayı kontrol eder ve uygun kıyafetler hazırlarım. Otel adresini telefonuma kaydederim. Basit bir plan yolculuktan keyif almama yardımcı olur."
+  },
+  {
+    "id": "read-27",
+    "level": "A2",
+    "category": "Günlük yaşam",
+    "title": "A missed appointment",
+    "trTitle": "Kaçırılan randevu",
+    "en": "Lena forgot her appointment because she did not check her calendar. She called the office and arranged another time. Now she sets a reminder the day before.",
+    "tr": "Lena takvimini kontrol etmediği için randevusunu unuttu. Ofisi aradı ve başka bir saat ayarladı. Artık bir gün önceden hatırlatıcı kuruyor."
+  },
+  {
+    "id": "read-28",
+    "level": "A2",
+    "category": "Günlük yaşam",
+    "title": "Learning to cook",
+    "trTitle": "Yemek yapmayı öğrenmek",
+    "en": "Tom wanted to make bread for the first time. He followed the recipe and waited for the dough to rise. The bread was not perfect, but he enjoyed learning.",
+    "tr": "Tom ilk kez ekmek yapmak istedi. Tarifi izledi ve hamurun kabarmasını bekledi. Ekmek mükemmel değildi ama öğrenmekten keyif aldı."
+  },
+  {
+    "id": "read-29",
+    "level": "A2",
+    "category": "Günlük yaşam",
+    "title": "A lost umbrella",
+    "trTitle": "Kayıp şemsiye",
+    "en": "It started raining while Elif was on the train. She noticed that her umbrella was missing. At the station, she asked at the lost property office.",
+    "tr": "Elif trendeyken yağmur başladı. Şemsiyesinin kayıp olduğunu fark etti. İstasyonda kayıp eşya ofisine sordu."
+  },
+  {
+    "id": "read-30",
+    "level": "A2",
+    "category": "Coğrafya",
+    "title": "Why coasts are windy",
+    "trTitle": "Kıyılar neden rüzgârlıdır",
+    "en": "Land often warms faster than the sea during the day. Warm air rises over the land and cooler air moves in from the water. This movement can create a sea breeze.",
+    "tr": "Gündüz kara genellikle denizden daha hızlı ısınır. Karada sıcak hava yükselir ve sudan daha serin hava gelir. Bu hareket deniz meltemi oluşturabilir."
+  },
+  {
+    "id": "read-31",
+    "level": "A2",
+    "category": "Coğrafya",
+    "title": "Reading a map",
+    "trTitle": "Harita okumak",
+    "en": "A map shows places in a smaller form. Its legend explains the symbols, and its scale helps us estimate distances. North is often at the top, but we should check the direction arrow.",
+    "tr": "Harita yerleri küçültülmüş biçimde gösterir. Lejant sembolleri açıklar, ölçek uzaklıkları tahmin etmemizi sağlar. Kuzey genellikle üsttedir ancak yön okunu kontrol etmeliyiz."
+  },
+  {
+    "id": "read-32",
+    "level": "A2",
+    "category": "Bilim",
+    "title": "How shadows change",
+    "trTitle": "Gölgeler nasıl değişir",
+    "en": "A shadow forms when an object blocks light. Outside, shadows change as the Sun appears to move across the sky. Comparing shadows can help us understand the position of the Sun.",
+    "tr": "Bir nesne ışığı engellediğinde gölge oluşur. Dışarıda Güneş gökyüzünde hareket ediyormuş gibi göründükçe gölgeler değişir. Gölgeleri karşılaştırmak Güneş'in konumunu anlamamıza yardımcı olabilir."
+  },
+  {
+    "id": "read-33",
+    "level": "A2",
+    "category": "Bilim",
+    "title": "The life of a butterfly",
+    "trTitle": "Kelebeğin yaşamı",
+    "en": "A butterfly begins its life as an egg. A caterpillar comes out and grows before forming a pupa. Later, an adult butterfly emerges.",
+    "tr": "Kelebek yaşamına yumurta olarak başlar. Tırtıl çıkar ve pupa oluşturmadan önce büyür. Daha sonra yetişkin bir kelebek ortaya çıkar."
+  },
+  {
+    "id": "read-34",
+    "level": "A2",
+    "category": "Teknoloji",
+    "title": "A strong password",
+    "trTitle": "Güçlü parola",
+    "en": "A long, unique password makes an account harder to guess. Using the same password everywhere creates a risk. A password manager can help people remember different passwords.",
+    "tr": "Uzun ve benzersiz bir parola hesabın tahmin edilmesini zorlaştırır. Her yerde aynı parolayı kullanmak risk oluşturur. Parola yöneticisi farklı parolaları hatırlamaya yardımcı olabilir."
+  },
+  {
+    "id": "read-35",
+    "level": "A2",
+    "category": "Teknoloji",
+    "title": "A digital notebook",
+    "trTitle": "Dijital defter",
+    "en": "A digital notebook lets students organise their notes by topic. They can search for a word instead of turning many pages. Saving a backup helps protect their work.",
+    "tr": "Dijital defter öğrencilerin notlarını konulara göre düzenlemesini sağlar. Çok sayıda sayfa çevirmek yerine kelime arayabilirler. Yedek almak çalışmalarını korumaya yardımcı olur."
+  },
+  {
+    "id": "read-36",
+    "level": "A2",
+    "category": "Çevre",
+    "title": "Saving electricity",
+    "trTitle": "Elektrik tasarrufu",
+    "en": "We can turn off lights when we leave a room. Efficient lamps use less electricity for the same amount of light. Small habits can reduce household energy use.",
+    "tr": "Odadan çıkarken ışıkları kapatabiliriz. Verimli lambalar aynı miktarda ışık için daha az elektrik kullanır. Küçük alışkanlıklar evdeki enerji tüketimini azaltabilir."
+  },
+  {
+    "id": "read-37",
+    "level": "A2",
+    "category": "Kültür",
+    "title": "Visiting a museum",
+    "trTitle": "Müzeyi ziyaret etmek",
+    "en": "A museum keeps objects that tell stories about the past. Visitors read labels to learn where objects came from. Some museums also offer audio guides.",
+    "tr": "Müze geçmiş hakkında hikâyeler anlatan nesneleri saklar. Ziyaretçiler nesnelerin nereden geldiğini öğrenmek için etiketleri okur. Bazı müzeler sesli rehber de sunar."
+  },
+  {
+    "id": "read-38",
+    "level": "A2",
+    "category": "Spor",
+    "title": "Training for a race",
+    "trTitle": "Yarışa hazırlanmak",
+    "en": "A runner builds fitness gradually before a race. Rest days give the body time to recover. A training diary helps the runner notice progress.",
+    "tr": "Bir koşucu yarıştan önce kondisyonunu aşamalı olarak geliştirir. Dinlenme günleri vücudun toparlanmasına zaman verir. Antrenman günlüğü ilerlemeyi fark etmeye yardımcı olur."
+  },
+  {
+    "id": "read-39",
+    "level": "A2",
+    "category": "İş ve ekonomi",
+    "title": "Comparing prices",
+    "trTitle": "Fiyatları karşılaştırmak",
+    "en": "Two products can have different package sizes. Looking only at the total price can be misleading. The price per kilogram or litre makes comparison easier.",
+    "tr": "İki ürünün paket boyutları farklı olabilir. Yalnız toplam fiyata bakmak yanıltıcı olabilir. Kilogram veya litre başına fiyat karşılaştırmayı kolaylaştırır."
+  },
+  {
+    "id": "read-40",
+    "level": "A2",
+    "category": "Sağlık",
+    "title": "A regular bedtime",
+    "trTitle": "Düzenli uyku saati",
+    "en": "Going to bed at a similar time each night can support a regular sleep routine. A quiet, comfortable room may help us relax. Turning off bright screens before bed is another useful habit.",
+    "tr": "Her gece benzer saatte yatmak düzenli uyku alışkanlığını destekleyebilir. Sessiz ve rahat bir oda gevşememize yardımcı olabilir. Yatmadan önce parlak ekranları kapatmak başka bir yararlı alışkanlıktır."
+  },
+  {
+    "id": "read-41",
+    "level": "B1",
+    "category": "Günlük yaşam",
+    "title": "Studying with friends",
+    "trTitle": "Arkadaşlarla çalışmak",
+    "en": "A study group can make difficult topics easier to understand. Each member can explain one idea, while others ask questions. The group works best when everyone prepares in advance.",
+    "tr": "Bir çalışma grubu zor konuların anlaşılmasını kolaylaştırabilir. Her üye bir fikri açıklarken diğerleri soru sorabilir. Grup herkes önceden hazırlandığında en iyi şekilde çalışır."
+  },
+  {
+    "id": "read-42",
+    "level": "B1",
+    "category": "Günlük yaşam",
+    "title": "Managing notifications",
+    "trTitle": "Bildirimleri yönetmek",
+    "en": "Frequent notifications interrupt concentration, even when the message is unimportant. Some students put their phones on silent while studying. Checking messages during planned breaks allows them to stay focused.",
+    "tr": "Sık bildirimler mesaj önemsiz olsa bile dikkati böler. Bazı öğrenciler çalışırken telefonlarını sessize alır. Mesajları planlı molalarda kontrol etmek odaklanmayı sağlar."
+  },
+  {
+    "id": "read-43",
+    "level": "B1",
+    "category": "Coğrafya",
+    "title": "The water cycle",
+    "trTitle": "Su döngüsü",
+    "en": "Water evaporates from oceans, lakes and soil. As moist air cools, water vapour condenses into droplets and may fall as precipitation. Some water enters the ground, while the rest flows back toward rivers and seas.",
+    "tr": "Su okyanuslardan, göllerden ve topraktan buharlaşır. Nemli hava soğudukça su buharı damlacıklara yoğunlaşır ve yağış olarak düşebilir. Suyun bir kısmı toprağa girerken kalanı nehirlere ve denizlere akar."
+  },
+  {
+    "id": "read-44",
+    "level": "B1",
+    "category": "Coğrafya",
+    "title": "Growing cities",
+    "trTitle": "Büyüyen şehirler",
+    "en": "As cities expand, housing and transport demand increase. Good planning can connect homes to jobs without requiring long car journeys. Parks and public spaces also improve urban life.",
+    "tr": "Şehirler genişledikçe konut ve ulaşım talebi artar. İyi planlama evleri uzun otomobil yolculukları gerektirmeden iş yerlerine bağlayabilir. Parklar ve kamusal alanlar da kent yaşamını iyileştirir."
+  },
+  {
+    "id": "read-45",
+    "level": "B1",
+    "category": "Coğrafya",
+    "title": "Earthquake maps",
+    "trTitle": "Deprem haritaları",
+    "en": "Earthquake hazard maps indicate areas that may experience strong shaking. They cannot tell us the exact date of a future earthquake. Engineers use hazard information to design safer buildings.",
+    "tr": "Deprem tehlike haritaları güçlü sarsıntı yaşayabilecek alanları gösterir. Gelecekteki bir depremin kesin tarihini söyleyemezler. Mühendisler daha güvenli binalar tasarlamak için tehlike bilgisini kullanır."
+  },
+  {
+    "id": "read-46",
+    "level": "B1",
+    "category": "Bilim",
+    "title": "Batteries and energy",
+    "trTitle": "Piller ve enerji",
+    "en": "A battery stores energy in chemical form and converts it into electrical energy when connected to a circuit. Rechargeable batteries reverse part of this process. Their useful life depends on design and use.",
+    "tr": "Pil enerjiyi kimyasal biçimde depolar ve devreye bağlandığında elektrik enerjisine dönüştürür. Şarj edilebilir piller bu sürecin bir kısmını tersine çevirir. Kullanım ömürleri tasarım ve kullanıma bağlıdır."
+  },
+  {
+    "id": "read-47",
+    "level": "B1",
+    "category": "Bilim",
+    "title": "Why salt melts ice",
+    "trTitle": "Tuz buzu neden eritir",
+    "en": "Salt lowers the freezing point of water. When salt dissolves in a thin layer of liquid on ice, it can help prevent the water from freezing again. The method becomes less effective at very low temperatures.",
+    "tr": "Tuz suyun donma noktasını düşürür. Buz üzerindeki ince sıvı tabakasında çözüldüğünde suyun yeniden donmasını önlemeye yardımcı olabilir. Yöntem çok düşük sıcaklıklarda daha az etkili olur."
+  },
+  {
+    "id": "read-48",
+    "level": "B1",
+    "category": "Teknoloji",
+    "title": "Satellite images",
+    "trTitle": "Uydu görüntüleri",
+    "en": "Satellites collect information about Earth's surface from orbit. Images taken at different dates can reveal changes in forests, lakes and cities. Researchers must account for clouds and image resolution.",
+    "tr": "Uydular yörüngeden Dünya yüzeyi hakkında bilgi toplar. Farklı tarihlerde alınan görüntüler orman, göl ve şehirlerdeki değişimleri gösterebilir. Araştırmacılar bulutları ve görüntü çözünürlüğünü hesaba katmalıdır."
+  },
+  {
+    "id": "read-49",
+    "level": "B1",
+    "category": "Teknoloji",
+    "title": "How search engines work",
+    "trTitle": "Arama motorları nasıl çalışır",
+    "en": "Search engines collect information from many web pages and build an index. When we enter a query, they rank relevant results. A high ranking does not guarantee that a page is accurate.",
+    "tr": "Arama motorları birçok web sayfasından bilgi toplar ve dizin oluşturur. Sorgu girdiğimizde ilgili sonuçları sıralarlar. Yüksek sıralama bir sayfanın doğru olduğunu garanti etmez."
+  },
+  {
+    "id": "read-50",
+    "level": "B1",
+    "category": "Çevre",
+    "title": "Food waste",
+    "trTitle": "Gıda israfı",
+    "en": "Food waste uses resources that were needed to grow, transport and store food. Planning meals and storing ingredients correctly can reduce waste at home. Preventing waste is often simpler than dealing with it afterwards.",
+    "tr": "Gıda israfı yiyecek yetiştirmek, taşımak ve depolamak için kullanılan kaynakları boşa harcar. Öğün planlamak ve malzemeleri doğru saklamak evde israfı azaltabilir. İsrafı önlemek sonradan onunla uğraşmaktan genellikle daha basittir."
+  },
+  {
+    "id": "read-51",
+    "level": "B1",
+    "category": "Çevre",
+    "title": "Urban trees",
+    "trTitle": "Kent ağaçları",
+    "en": "Trees provide shade and can cool streets during hot weather. Their roots also help absorb water, depending on soil conditions. Cities need to choose species suited to their local climate.",
+    "tr": "Ağaçlar gölge sağlar ve sıcak havalarda sokakları serinletebilir. Kökleri toprak koşullarına bağlı olarak suyun emilmesine de yardımcı olur. Şehirler yerel iklime uygun türleri seçmelidir."
+  },
+  {
+    "id": "read-52",
+    "level": "B1",
+    "category": "Kültür",
+    "title": "Oral history",
+    "trTitle": "Sözlü tarih",
+    "en": "Oral history records personal memories through interviews. Different people may remember the same event differently. Historians compare these accounts with other evidence to understand the past.",
+    "tr": "Sözlü tarih kişisel anıları görüşmelerle kaydeder. Farklı insanlar aynı olayı farklı hatırlayabilir. Tarihçiler geçmişi anlamak için bu anlatıları diğer kanıtlarla karşılaştırır."
+  },
+  {
+    "id": "read-53",
+    "level": "B1",
+    "category": "Spor",
+    "title": "The role of a referee",
+    "trTitle": "Hakemin rolü",
+    "en": "A referee applies the rules of a game and makes decisions under pressure. Players sometimes disagree with decisions, but respectful communication is important. Clear rules help competition remain fair.",
+    "tr": "Hakem oyunun kurallarını uygular ve baskı altında karar verir. Oyuncular bazen kararlara katılmaz ancak saygılı iletişim önemlidir. Açık kurallar rekabetin adil kalmasına yardımcı olur."
+  },
+  {
+    "id": "read-54",
+    "level": "B1",
+    "category": "İş ve ekonomi",
+    "title": "A simple budget",
+    "trTitle": "Basit bütçe",
+    "en": "A budget compares expected income with planned spending. Separating necessary costs from optional purchases helps people make choices. Reviewing the budget regularly allows them to adjust when circumstances change.",
+    "tr": "Bütçe beklenen geliri planlanan harcamalarla karşılaştırır. Zorunlu maliyetleri isteğe bağlı alışverişlerden ayırmak seçim yapmaya yardımcı olur. Bütçeyi düzenli incelemek koşullar değiştiğinde uyarlama sağlar."
+  },
+  {
+    "id": "read-55",
+    "level": "B1",
+    "category": "Sağlık",
+    "title": "Reading a food label",
+    "trTitle": "Gıda etiketi okumak",
+    "en": "Food labels provide information about ingredients and nutrients. The serving size matters when comparing two products. People with allergies should pay particular attention to ingredient and allergen information.",
+    "tr": "Gıda etiketleri içerik ve besin öğeleri hakkında bilgi verir. İki ürünü karşılaştırırken porsiyon boyutu önemlidir. Alerjisi olan kişiler içerik ve alerjen bilgilerine özellikle dikkat etmelidir."
+  },
+  {
+    "id": "read-56",
+    "level": "B2",
+    "category": "Günlük yaşam",
+    "title": "The value of feedback",
+    "trTitle": "Geri bildirimin değeri",
+    "en": "Constructive feedback identifies a specific problem and suggests a realistic improvement. General criticism rarely gives learners enough information to act. A helpful exchange focuses on the work rather than the person.",
+    "tr": "Yapıcı geri bildirim belirli bir sorunu saptar ve gerçekçi bir iyileştirme önerir. Genel eleştiri öğrencilere harekete geçmek için nadiren yeterli bilgi verir. Yararlı bir görüşme kişiden çok çalışmaya odaklanır."
+  },
+  {
+    "id": "read-57",
+    "level": "B2",
+    "category": "Günlük yaşam",
+    "title": "Making time for hobbies",
+    "trTitle": "Hobilere zaman ayırmak",
+    "en": "A busy schedule can make leisure seem like a luxury. Yet activities chosen for enjoyment can provide a break from routine obligations. Setting aside a manageable amount of time makes a hobby easier to sustain.",
+    "tr": "Yoğun bir program boş zamanı lüks gibi gösterebilir. Oysa keyif için seçilen etkinlikler rutin yükümlülüklerden uzaklaşma fırsatı sunabilir. Yönetilebilir miktarda zaman ayırmak hobiyi sürdürmeyi kolaylaştırır."
+  },
+  {
+    "id": "read-58",
+    "level": "B2",
+    "category": "Coğrafya",
+    "title": "River basins and floods",
+    "trTitle": "Akarsu havzaları ve taşkınlar",
+    "en": "A drainage basin collects runoff that eventually reaches a common outlet. When intense rainfall exceeds the ability of soil and channels to absorb or carry water, flooding may occur. Land use upstream can influence downstream risk.",
+    "tr": "Akarsu havzası sonunda ortak bir çıkışa ulaşan yüzey akışını toplar. Şiddetli yağış toprak ve kanalların suyu emme ya da taşıma kapasitesini aştığında taşkın oluşabilir. Yukarı havzadaki arazi kullanımı aşağı havzadaki riski etkileyebilir."
+  },
+  {
+    "id": "read-59",
+    "level": "B2",
+    "category": "Coğrafya",
+    "title": "Population pyramids",
+    "trTitle": "Nüfus piramitleri",
+    "en": "A population pyramid represents the distribution of people by age and sex. A broad base may indicate relatively high recent birth rates, whereas a narrow base can reflect declining fertility. Migration can complicate these patterns.",
+    "tr": "Nüfus piramidi insanların yaş ve cinsiyete göre dağılımını gösterir. Geniş taban yakın dönemde görece yüksek doğum oranlarına işaret edebilirken dar taban doğurganlıktaki düşüşü yansıtabilir. Göç bu örüntüleri karmaşıklaştırabilir."
+  },
+  {
+    "id": "read-60",
+    "level": "B2",
+    "category": "Coğrafya",
+    "title": "Why deserts differ",
+    "trTitle": "Çöller neden farklıdır",
+    "en": "Deserts are defined mainly by limited precipitation rather than high temperatures. Some form under persistent high pressure, while others develop in the rain shadow of mountains. Cold deserts demonstrate the diversity of dry environments.",
+    "tr": "Çöller esas olarak yüksek sıcaklıkla değil sınırlı yağışla tanımlanır. Bazıları sürekli yüksek basınç altında, diğerleri dağların yağış gölgesinde oluşur. Soğuk çöller kurak ortamların çeşitliliğini gösterir."
+  },
+  {
+    "id": "read-61",
+    "level": "B2",
+    "category": "Bilim",
+    "title": "What makes a fair experiment",
+    "trTitle": "Adil deneyi ne oluşturur",
+    "en": "An experiment tests a hypothesis by controlling relevant variables while changing the factor under investigation. Repeating measurements reduces the influence of random variation. Transparent methods allow other researchers to examine the findings.",
+    "tr": "Deney, incelenen etkeni değiştirirken ilgili değişkenleri kontrol ederek hipotezi sınar. Ölçümleri tekrarlamak rastgele değişkenliğin etkisini azaltır. Şeffaf yöntemler diğer araştırmacıların bulguları incelemesini sağlar."
+  },
+  {
+    "id": "read-62",
+    "level": "B2",
+    "category": "Bilim",
+    "title": "The greenhouse effect",
+    "trTitle": "Sera etkisi",
+    "en": "Certain gases absorb and emit infrared radiation, affecting how heat escapes from Earth. The natural greenhouse effect keeps the planet warmer than it would otherwise be. Increasing greenhouse gas concentrations alters the energy balance.",
+    "tr": "Bazı gazlar kızılötesi ışınımı soğurur ve yayar, ısının Dünya'dan kaçışını etkiler. Doğal sera etkisi gezegeni aksi durumda olacağından daha sıcak tutar. Sera gazı yoğunluğunun artması enerji dengesini değiştirir."
+  },
+  {
+    "id": "read-63",
+    "level": "B2",
+    "category": "Teknoloji",
+    "title": "Artificial intelligence in education",
+    "trTitle": "Eğitimde yapay zekâ",
+    "en": "AI tools can produce practice questions and explanations at different levels. However, their outputs may include mistakes or invented references. Teachers can use these tools effectively by reviewing material before sharing it with students.",
+    "tr": "Yapay zekâ araçları farklı seviyelerde alıştırma soruları ve açıklamalar üretebilir. Ancak çıktılar hata veya uydurma kaynak içerebilir. Öğretmenler materyali öğrencilerle paylaşmadan inceleyerek bu araçları etkili kullanabilir."
+  },
+  {
+    "id": "read-64",
+    "level": "B2",
+    "category": "Teknoloji",
+    "title": "Digital accessibility",
+    "trTitle": "Dijital erişilebilirlik",
+    "en": "Accessible websites support users with different abilities and devices. Clear contrast, keyboard navigation and descriptive labels help people interact with content. Accessibility should be considered during design, not added only after complaints.",
+    "tr": "Erişilebilir web siteleri farklı becerilere ve cihazlara sahip kullanıcıları destekler. Belirgin kontrast, klavye ile gezinme ve açıklayıcı etiketler içerikle etkileşime yardımcı olur. Erişilebilirlik yalnızca şikâyetlerden sonra değil tasarım sırasında düşünülmelidir."
+  },
+  {
+    "id": "read-65",
+    "level": "B2",
+    "category": "Çevre",
+    "title": "Renewable energy storage",
+    "trTitle": "Yenilenebilir enerji depolama",
+    "en": "Solar and wind power vary with weather and time of day. Storage can shift some electricity from periods of high production to periods of high demand. A reliable system also needs transmission capacity and flexible management.",
+    "tr": "Güneş ve rüzgâr enerjisi hava durumuna ve günün saatine göre değişir. Depolama elektriğin bir kısmını üretimin yüksek olduğu dönemlerden talebin yüksek olduğu dönemlere aktarabilir. Güvenilir sistem iletim kapasitesi ve esnek yönetim de gerektirir."
+  },
+  {
+    "id": "read-66",
+    "level": "B2",
+    "category": "Çevre",
+    "title": "The circular economy",
+    "trTitle": "Döngüsel ekonomi",
+    "en": "A circular economy aims to retain the value of materials through repair, reuse and recycling. Designing products for a longer life can reduce the need for new resources. Recycling alone cannot address every form of waste.",
+    "tr": "Döngüsel ekonomi tamir, yeniden kullanım ve geri dönüşüm yoluyla malzemelerin değerini korumayı amaçlar. Ürünleri uzun ömürlü tasarlamak yeni kaynak ihtiyacını azaltabilir. Tek başına geri dönüşüm her tür atığı çözemez."
+  },
+  {
+    "id": "read-67",
+    "level": "B2",
+    "category": "Kültür",
+    "title": "Preserving historic buildings",
+    "trTitle": "Tarihi yapıları korumak",
+    "en": "Restoring a historic building requires balancing safety, authenticity and present-day use. Replacing every old material can destroy evidence of its history. Careful documentation helps future generations understand the choices made during restoration.",
+    "tr": "Tarihi bir yapıyı restore etmek güvenlik, özgünlük ve güncel kullanım arasında denge gerektirir. Her eski malzemeyi değiştirmek geçmişine ait kanıtları yok edebilir. Dikkatli belgeleme gelecek kuşakların restorasyon tercihlerini anlamasını sağlar."
+  },
+  {
+    "id": "read-68",
+    "level": "B2",
+    "category": "Spor",
+    "title": "Analysing team performance",
+    "trTitle": "Takım performansını analiz etmek",
+    "en": "Statistics can reveal patterns that are difficult to notice during a match. However, possession or passing numbers alone cannot explain every result. Coaches combine data with video and tactical observation.",
+    "tr": "İstatistikler maç sırasında fark edilmesi zor örüntüleri ortaya çıkarabilir. Ancak topa sahip olma veya pas sayıları tek başına her sonucu açıklayamaz. Antrenörler verileri video ve taktik gözlemle birleştirir."
+  },
+  {
+    "id": "read-69",
+    "level": "B2",
+    "category": "İş ve ekonomi",
+    "title": "Inflation and purchasing power",
+    "trTitle": "Enflasyon ve alım gücü",
+    "en": "Inflation is a general rise in prices over time. If income grows more slowly than prices, purchasing power falls. Individual households experience inflation differently because their spending patterns vary.",
+    "tr": "Enflasyon zaman içinde fiyatların genel olarak artmasıdır. Gelir fiyatlardan daha yavaş büyürse alım gücü düşer. Haneler harcama örüntüleri farklı olduğundan enflasyonu farklı deneyimler."
+  },
+  {
+    "id": "read-70",
+    "level": "B2",
+    "category": "Sağlık",
+    "title": "Understanding health information",
+    "trTitle": "Sağlık bilgisini anlamak",
+    "en": "A headline may exaggerate the conclusions of a medical study. Readers should check whether research involved humans, how many participants were included and what the authors actually concluded. A single result rarely settles a complicated question.",
+    "tr": "Bir manşet tıbbi çalışmanın sonuçlarını abartabilir. Okuyucular araştırmanın insanlarla yapılıp yapılmadığını, katılımcı sayısını ve yazarların gerçekte ne sonucuna vardığını kontrol etmelidir. Tek sonuç karmaşık bir soruyu nadiren çözer."
+  },
+  {
+    "id": "read-71",
+    "level": "C1",
+    "category": "Günlük yaşam",
+    "title": "Attention and deep work",
+    "trTitle": "Dikkat ve derin çalışma",
+    "en": "Sustained attention is difficult to cultivate when tasks are repeatedly interrupted. Establishing boundaries around periods of focused work can reduce unnecessary switching. The appropriate routine nevertheless depends on individual responsibilities and circumstances.",
+    "tr": "Görevler sürekli kesintiye uğradığında sürdürülebilir dikkat geliştirmek zordur. Odaklanmış çalışma dönemlerine sınırlar koymak gereksiz geçişleri azaltabilir. Uygun rutin yine de bireysel sorumluluk ve koşullara bağlıdır."
+  },
+  {
+    "id": "read-72",
+    "level": "C1",
+    "category": "Günlük yaşam",
+    "title": "The limits of multitasking",
+    "trTitle": "Çoklu görevlerin sınırları",
+    "en": "What appears to be simultaneous work often involves rapid switching between activities. Complex tasks compete for limited cognitive resources, potentially increasing errors. Distinguishing routine actions from demanding decisions can improve planning.",
+    "tr": "Eş zamanlı çalışma gibi görünen şey çoğu kez etkinlikler arasında hızlı geçiştir. Karmaşık görevler sınırlı bilişsel kaynaklar için yarışır ve hataları artırabilir. Rutin eylemleri zorlu kararlardan ayırmak planlamayı iyileştirebilir."
+  },
+  {
+    "id": "read-73",
+    "level": "C1",
+    "category": "Coğrafya",
+    "title": "Spatial inequality",
+    "trTitle": "Mekânsal eşitsizlik",
+    "en": "Access to employment, healthcare and education varies across geographical space. Transport networks and housing markets can reinforce or mitigate existing disparities. Spatial analysis therefore needs to consider both physical distance and the affordability of access.",
+    "tr": "İstihdam, sağlık ve eğitime erişim coğrafi mekânda değişir. Ulaşım ağları ve konut piyasaları mevcut eşitsizlikleri güçlendirebilir veya azaltabilir. Mekânsal analiz bu nedenle hem fiziksel uzaklığı hem erişimin karşılanabilirliğini değerlendirmelidir."
+  },
+  {
+    "id": "read-74",
+    "level": "C1",
+    "category": "Coğrafya",
+    "title": "Glacial landscapes",
+    "trTitle": "Buzul manzaraları",
+    "en": "Moving ice erodes and transports material, producing distinctive landscapes over long periods. U-shaped valleys and moraines can provide evidence of earlier glaciation. Interpreting these features requires distinguishing ice-related processes from subsequent modification by water and gravity.",
+    "tr": "Hareket eden buz uzun dönemlerde malzemeyi aşındırıp taşıyarak özgün manzaralar oluşturur. U biçimli vadiler ve morenler önceki buzullaşmanın kanıtını sağlayabilir. Bu şekilleri yorumlamak buzla ilgili süreçleri su ve yer çekiminin sonraki değişikliklerinden ayırmayı gerektirir."
+  },
+  {
+    "id": "read-75",
+    "level": "C1",
+    "category": "Coğrafya",
+    "title": "Coastal adaptation",
+    "trTitle": "Kıyı uyumu",
+    "en": "Coastal communities face risks arising from sea-level rise, erosion and extreme events. Hard defences may protect one stretch of coast while altering sediment movement elsewhere. Adaptation strategies must therefore weigh local protection against wider ecological and social effects.",
+    "tr": "Kıyı toplulukları deniz seviyesi yükselmesi, erozyon ve aşırı olaylardan kaynaklanan risklerle karşılaşır. Sert savunma yapıları bir kıyı kesimini korurken başka yerde tortu hareketini değiştirebilir. Uyum stratejileri bu yüzden yerel korumayı geniş ekolojik ve toplumsal etkilerle tartmalıdır."
+  },
+  {
+    "id": "read-76",
+    "level": "C1",
+    "category": "Bilim",
+    "title": "Correlation and causation",
+    "trTitle": "Korelasyon ve nedensellik",
+    "en": "An association between two variables does not necessarily establish a causal relationship. Confounding factors may influence both variables, producing a misleading pattern. Stronger causal arguments typically require a suitable study design and careful consideration of alternative explanations.",
+    "tr": "İki değişken arasındaki ilişki zorunlu olarak nedensel bağ kurmaz. Karıştırıcı etkenler her iki değişkeni etkileyerek yanıltıcı örüntü oluşturabilir. Daha güçlü nedensellik savları genellikle uygun araştırma tasarımı ve alternatif açıklamaların dikkatle değerlendirilmesini gerektirir."
+  },
+  {
+    "id": "read-77",
+    "level": "C1",
+    "category": "Bilim",
+    "title": "The reproducibility of research",
+    "trTitle": "Araştırmanın yeniden üretilebilirliği",
+    "en": "Reproducible research makes its methods and relevant data sufficiently transparent for independent scrutiny. Differences between repeated studies can expose hidden assumptions or contextual variation. Such scrutiny is an essential part of scientific self-correction.",
+    "tr": "Yeniden üretilebilir araştırma yöntemlerini ve ilgili verilerini bağımsız inceleme için yeterince şeffaf kılar. Tekrarlanan çalışmalar arasındaki farklar gizli varsayımları veya bağlamsal değişimi açığa çıkarabilir. Bu inceleme bilimin kendini düzeltmesinin temel parçasıdır."
+  },
+  {
+    "id": "read-78",
+    "level": "C1",
+    "category": "Teknoloji",
+    "title": "Algorithmic bias",
+    "trTitle": "Algoritmik önyargı",
+    "en": "Automated systems can inherit systematic biases from training data, design choices and evaluation criteria. Improving performance on average may conceal poor outcomes for particular groups. Responsible evaluation therefore includes disaggregated testing and scrutiny of deployment conditions.",
+    "tr": "Otomatik sistemler eğitim verilerinden, tasarım tercihlerinden ve değerlendirme ölçütlerinden sistematik önyargılar devralabilir. Ortalama performansın iyileşmesi belirli gruplardaki kötü sonuçları gizleyebilir. Sorumlu değerlendirme bu nedenle ayrıştırılmış testleri ve uygulama koşullarının incelenmesini içerir."
+  },
+  {
+    "id": "read-79",
+    "level": "C1",
+    "category": "Teknoloji",
+    "title": "Open-source software",
+    "trTitle": "Açık kaynak yazılım",
+    "en": "Open-source licensing enables collaboration by granting users specified rights to inspect, modify and distribute software. These rights come with conditions that differ across licences. Sustainable projects also depend on maintainers, documentation and security practices.",
+    "tr": "Açık kaynak lisanslama kullanıcılara yazılımı inceleme, değiştirme ve dağıtma konusunda belirli haklar tanıyarak iş birliğini sağlar. Bu haklar lisanslara göre değişen koşullarla gelir. Sürdürülebilir projeler ayrıca bakım yapan kişilere, belgelere ve güvenlik uygulamalarına bağlıdır."
+  },
+  {
+    "id": "read-80",
+    "level": "C1",
+    "category": "Çevre",
+    "title": "Biodiversity and resilience",
+    "trTitle": "Biyoçeşitlilik ve direnç",
+    "en": "Biological diversity can support ecosystem functioning by providing species with different ecological roles. The loss of key species may disrupt interactions that are not immediately visible. Conservation strategies need to address habitat quality as well as species numbers.",
+    "tr": "Biyolojik çeşitlilik farklı ekolojik roller üstlenen türler sağlayarak ekosistem işleyişini destekleyebilir. Kilit türlerin kaybı hemen görünmeyen etkileşimleri bozabilir. Koruma stratejileri tür sayılarının yanında habitat niteliğini de ele almalıdır."
+  },
+  {
+    "id": "read-81",
+    "level": "C1",
+    "category": "Çevre",
+    "title": "Life-cycle assessment",
+    "trTitle": "Yaşam döngüsü değerlendirmesi",
+    "en": "Life-cycle assessment examines environmental impacts across stages such as extraction, production, use and disposal. The choice of system boundaries can substantially influence conclusions. Comparisons are meaningful only when products are evaluated against compatible assumptions.",
+    "tr": "Yaşam döngüsü değerlendirmesi çıkarım, üretim, kullanım ve bertaraf gibi aşamalardaki çevresel etkileri inceler. Sistem sınırlarının seçimi sonuçları önemli ölçüde etkileyebilir. Karşılaştırmalar yalnızca ürünler uyumlu varsayımlarla değerlendirildiğinde anlamlıdır."
+  },
+  {
+    "id": "read-82",
+    "level": "C1",
+    "category": "Kültür",
+    "title": "Language and identity",
+    "trTitle": "Dil ve kimlik",
+    "en": "Language can express belonging while also reflecting social and historical change. Speakers often adapt their vocabulary and register to different contexts. Preserving linguistic diversity requires recognising the value of everyday communication alongside formal education.",
+    "tr": "Dil aidiyeti ifade ederken toplumsal ve tarihsel değişimi de yansıtabilir. Konuşurlar kelime dağarcığını ve söyleyiş düzeyini farklı bağlamlara uyarlar. Dilsel çeşitliliği korumak örgün eğitimin yanında gündelik iletişimin değerini tanımayı gerektirir."
+  },
+  {
+    "id": "read-83",
+    "level": "C1",
+    "category": "Spor",
+    "title": "Technology in officiating",
+    "trTitle": "Hakemlikte teknoloji",
+    "en": "Video assistance can offer officials additional evidence, but it does not remove the need for interpretation. Excessive interruptions may also change the rhythm of a contest. Effective implementation depends on clear criteria for when intervention is appropriate.",
+    "tr": "Video desteği hakemlere ek kanıt sunabilir fakat yorum ihtiyacını ortadan kaldırmaz. Aşırı kesintiler müsabakanın ritmini de değiştirebilir. Etkili uygulama müdahalenin ne zaman uygun olduğuna ilişkin açık ölçütlere bağlıdır."
+  },
+  {
+    "id": "read-84",
+    "level": "C1",
+    "category": "İş ve ekonomi",
+    "title": "Supply chain resilience",
+    "trTitle": "Tedarik zinciri direnci",
+    "en": "A supply chain optimised solely for low costs may be vulnerable to disruption. Diversifying suppliers and maintaining appropriate inventories can increase resilience, although both strategies involve trade-offs. Managers must assess risks across the entire network.",
+    "tr": "Yalnızca düşük maliyetler için optimize edilen tedarik zinciri kesintilere karşı kırılgan olabilir. Tedarikçileri çeşitlendirmek ve uygun stok tutmak direnci artırabilir ancak her iki strateji de ödünleşimler içerir. Yöneticiler bütün ağdaki riskleri değerlendirmelidir."
+  },
+  {
+    "id": "read-85",
+    "level": "C1",
+    "category": "Sağlık",
+    "title": "Public health communication",
+    "trTitle": "Halk sağlığı iletişimi",
+    "en": "Effective public health messages acknowledge uncertainty while providing actionable information. Excessive technical detail can obscure the central recommendation, whereas oversimplification may undermine trust. Communication strategies should be adapted to the needs of different audiences.",
+    "tr": "Etkili halk sağlığı mesajları uygulanabilir bilgi sağlarken belirsizliği kabul eder. Aşırı teknik ayrıntı temel öneriyi gizleyebilir, aşırı basitleştirme ise güveni zedeleyebilir. İletişim stratejileri farklı kitlelerin ihtiyaçlarına uyarlanmalıdır."
+  },
+  {
+    "id": "read-86",
+    "level": "C2",
+    "category": "Coğrafya",
+    "title": "Scale and geographical inference",
+    "trTitle": "Ölçek ve coğrafi çıkarım",
+    "en": "Spatial relationships observed at one scale may disappear or even reverse at another. Aggregating data can conceal variation within neighbourhoods and generate misleading associations. Robust geographical inference therefore requires explicit consideration of the spatial units used in analysis.",
+    "tr": "Bir ölçekte gözlenen mekânsal ilişkiler başka ölçekte kaybolabilir, hatta tersine dönebilir. Verilerin toplulaştırılması mahalle içi değişimi gizleyip yanıltıcı ilişkiler üretebilir. Sağlam coğrafi çıkarım bu nedenle analizde kullanılan mekânsal birimlerin açıkça değerlendirilmesini gerektirir."
+  },
+  {
+    "id": "read-87",
+    "level": "C2",
+    "category": "Coğrafya",
+    "title": "Political borders and watersheds",
+    "trTitle": "Siyasi sınırlar ve havzalar",
+    "en": "The physical boundaries of drainage basins rarely coincide perfectly with administrative jurisdictions. Consequently, decisions made upstream may impose environmental costs on communities lacking direct political influence over them. Cooperative governance is indispensable where hydrological interdependence transcends institutional boundaries.",
+    "tr": "Akarsu havzalarının fiziksel sınırları idari yetki alanlarıyla nadiren tam örtüşür. Bu nedenle yukarı havzada alınan kararlar üzerlerinde doğrudan siyasi etkisi olmayan topluluklara çevresel maliyet yükleyebilir. Hidrolojik karşılıklı bağımlılığın kurumsal sınırları aştığı yerlerde iş birliğine dayalı yönetişim vazgeçilmezdir."
+  },
+  {
+    "id": "read-88",
+    "level": "C2",
+    "category": "Coğrafya",
+    "title": "Urban heat and equity",
+    "trTitle": "Kentsel sıcaklık ve eşitlik",
+    "en": "Uneven exposure to urban heat often reflects the distribution of vegetation, building materials and socioeconomic resources. Citywide averages may obscure neighbourhoods where residents face disproportionate exposure. Equitable adaptation demands granular evidence alongside meaningful participation by affected communities.",
+    "tr": "Kentsel sıcaklığa eşitsiz maruz kalma çoğu kez bitki örtüsü, yapı malzemeleri ve sosyoekonomik kaynakların dağılımını yansıtır. Kent geneli ortalamaları sakinlerin orantısız maruz kaldığı mahalleleri gizleyebilir. Adil uyum ayrıntılı kanıtların yanında etkilenen toplulukların anlamlı katılımını gerektirir."
+  },
+  {
+    "id": "read-89",
+    "level": "C2",
+    "category": "Bilim",
+    "title": "Uncertainty in models",
+    "trTitle": "Modellerde belirsizlik",
+    "en": "Model outputs are conditional on structural assumptions, parameter estimates and input data. Expressing results as a single precise figure can imply a degree of certainty that the evidence does not warrant. Sensitivity analysis can clarify which assumptions materially affect conclusions.",
+    "tr": "Model çıktıları yapısal varsayımlara, parametre tahminlerine ve girdi verilerine bağlıdır. Sonuçları tek bir kesin sayı olarak ifade etmek kanıtların haklı çıkarmadığı kesinlik derecesi ima edebilir. Duyarlılık analizi hangi varsayımların sonuçları önemli ölçüde etkilediğini açıklığa kavuşturabilir."
+  },
+  {
+    "id": "read-90",
+    "level": "C2",
+    "category": "Bilim",
+    "title": "Scientific consensus",
+    "trTitle": "Bilimsel uzlaşı",
+    "en": "Scientific consensus is not equivalent to unanimity; it reflects the convergence of evidence and expert judgement over time. Disagreement can persist over mechanisms, magnitudes or methodological details without overturning a well-supported central conclusion. A nuanced interpretation distinguishes substantive challenges from peripheral uncertainties.",
+    "tr": "Bilimsel uzlaşı oybirliğiyle eş anlamlı değildir; zaman içinde kanıt ve uzman yargılarının yakınlaşmasını yansıtır. İyi desteklenen temel sonucu geçersiz kılmadan mekanizmalar, büyüklükler veya yöntem ayrıntıları konusunda görüş ayrılığı sürebilir. İncelikli yorum esaslı itirazları ikincil belirsizliklerden ayırır."
+  },
+  {
+    "id": "read-91",
+    "level": "C2",
+    "category": "Teknoloji",
+    "title": "Data minimisation",
+    "trTitle": "Veri minimizasyonu",
+    "en": "Collecting information beyond what a service requires can increase security exposure and complicate accountability. Data minimisation challenges the assumption that additional information is invariably beneficial. Its practical implementation entails defining legitimate purposes and periodically reviewing retention policies.",
+    "tr": "Bir hizmetin gerektirdiğinin ötesinde bilgi toplamak güvenlik riskini artırabilir ve hesap verebilirliği zorlaştırabilir. Veri minimizasyonu ek bilginin her durumda yararlı olduğu varsayımına meydan okur. Uygulaması meşru amaçları tanımlamayı ve saklama politikalarını düzenli incelemeyi gerektirir."
+  },
+  {
+    "id": "read-92",
+    "level": "C2",
+    "category": "Teknoloji",
+    "title": "Automation and human judgement",
+    "trTitle": "Otomasyon ve insan yargısı",
+    "en": "Automation can improve consistency in repetitive tasks, yet its apparent precision may encourage excessive reliance. Human oversight is meaningful only if reviewers possess sufficient expertise, authority and time to intervene. Merely inserting a person into a workflow does not guarantee effective accountability.",
+    "tr": "Otomasyon tekrarlanan görevlerde tutarlılığı artırabilir ancak görünürdeki hassasiyeti aşırı güveni teşvik edebilir. İnsan denetimi yalnızca inceleyenler müdahale için yeterli uzmanlık, yetki ve zamana sahipse anlamlıdır. İş akışına yalnızca bir kişi eklemek etkili hesap verebilirliği garanti etmez."
+  },
+  {
+    "id": "read-93",
+    "level": "C2",
+    "category": "Çevre",
+    "title": "Environmental externalities",
+    "trTitle": "Çevresel dışsallıklar",
+    "en": "Environmental costs are frequently borne by parties who are not directly involved in the transaction that generates them. When market prices omit these costs, consumption and production decisions may diverge from socially desirable outcomes. Policy instruments attempt to address this discrepancy, though their distributional consequences require scrutiny.",
+    "tr": "Çevresel maliyetler sıklıkla onları oluşturan işlemde doğrudan yer almayan taraflarca karşılanır. Piyasa fiyatları bu maliyetleri içermediğinde tüketim ve üretim kararları toplumsal açıdan arzu edilen sonuçlardan uzaklaşabilir. Politika araçları bu farkı gidermeye çalışır ancak dağılımsal sonuçları incelenmelidir."
+  },
+  {
+    "id": "read-94",
+    "level": "C2",
+    "category": "Çevre",
+    "title": "Adaptation and maladaptation",
+    "trTitle": "Uyum ve hatalı uyum",
+    "en": "An intervention intended to reduce climate vulnerability may inadvertently increase risk elsewhere or in the future. This phenomenon is often described as maladaptation. Evaluating adaptation requires a long-term perspective attentive to feedback effects, unequal access and unintended consequences.",
+    "tr": "İklim kırılganlığını azaltmayı amaçlayan bir müdahale istemeden başka yerde veya gelecekte riski artırabilir. Bu olgu çoğu zaman hatalı uyum olarak adlandırılır. Uyumu değerlendirmek geri besleme etkilerine, eşitsiz erişime ve istenmeyen sonuçlara dikkat eden uzun vadeli bakış gerektirir."
+  },
+  {
+    "id": "read-95",
+    "level": "C2",
+    "category": "Kültür",
+    "title": "Translation and interpretation",
+    "trTitle": "Çeviri ve yorum",
+    "en": "Translation entails more than substituting lexical equivalents across languages. Cultural associations, pragmatic implications and genre conventions influence how a message is understood. A translator must negotiate competing priorities of accuracy, readability and contextual appropriateness.",
+    "tr": "Çeviri diller arasında sözcüksel karşılıkları değiştirmekten fazlasını içerir. Kültürel çağrışımlar, edimsel imalar ve tür gelenekleri mesajın nasıl anlaşıldığını etkiler. Çevirmen doğruluk, okunabilirlik ve bağlamsal uygunluğun rekabet eden öncelikleri arasında denge kurmalıdır."
+  },
+  {
+    "id": "read-96",
+    "level": "C2",
+    "category": "Kültür",
+    "title": "Archives and historical silence",
+    "trTitle": "Arşivler ve tarihsel sessizlik",
+    "en": "Historical archives are products of institutional priorities and uneven practices of preservation. The absence of a record cannot automatically be interpreted as evidence that an event did not occur. Critical archival research examines how records were created, selected and excluded.",
+    "tr": "Tarihsel arşivler kurumsal önceliklerin ve eşitsiz koruma uygulamalarının ürünleridir. Bir kaydın yokluğu otomatik olarak bir olayın gerçekleşmediğinin kanıtı şeklinde yorumlanamaz. Eleştirel arşiv araştırması kayıtların nasıl oluşturulduğunu, seçildiğini ve dışlandığını inceler."
+  },
+  {
+    "id": "read-97",
+    "level": "C2",
+    "category": "İş ve ekonomi",
+    "title": "Opportunity cost",
+    "trTitle": "Fırsat maliyeti",
+    "en": "The economic cost of a decision encompasses the value of the best alternative forgone, not merely its direct monetary expenditure. Scarce resources make such trade-offs unavoidable. Explicitly identifying relevant alternatives can improve decision-making without implying that every value is readily quantifiable.",
+    "tr": "Bir kararın ekonomik maliyeti yalnızca doğrudan parasal harcamasını değil vazgeçilen en iyi alternatifin değerini kapsar. Kıt kaynaklar böyle ödünleşimleri kaçınılmaz kılar. İlgili alternatifleri açıkça saptamak her değerin kolayca ölçülebilir olduğunu ima etmeden karar almayı iyileştirebilir."
+  },
+  {
+    "id": "read-98",
+    "level": "C2",
+    "category": "İş ve ekonomi",
+    "title": "Innovation and productivity",
+    "trTitle": "Yenilik ve verimlilik",
+    "en": "The adoption of new technology does not automatically translate into measurable productivity gains. Complementary investments in skills, organisational processes and infrastructure may be necessary before benefits materialise. Evaluating innovation therefore demands attention to implementation rather than acquisition alone.",
+    "tr": "Yeni teknolojinin benimsenmesi otomatik olarak ölçülebilir verimlilik artışlarına dönüşmez. Yararlar ortaya çıkmadan önce becerilere, örgütsel süreçlere ve altyapıya tamamlayıcı yatırımlar gerekebilir. Yeniliği değerlendirmek bu nedenle yalnız edinime değil uygulamaya dikkat etmeyi gerektirir."
+  },
+  {
+    "id": "read-99",
+    "level": "C2",
+    "category": "Sağlık",
+    "title": "Interpreting population risk",
+    "trTitle": "Nüfus riskini yorumlamak",
+    "en": "Population-level estimates can inform policy without accurately predicting an individual's outcome. Relative risk may appear striking while the absolute difference remains small. Responsible interpretation requires communicating both measures and explaining the limitations of the underlying evidence.",
+    "tr": "Nüfus düzeyindeki tahminler bireyin sonucunu doğru öngörmeden politika oluşturmayı destekleyebilir. Mutlak fark küçük kalırken göreli risk çarpıcı görünebilir. Sorumlu yorum her iki ölçüyü aktarmayı ve dayanak kanıtın sınırlılıklarını açıklamayı gerektirir."
+  },
+  {
+    "id": "read-100",
+    "level": "C2",
+    "category": "Günlük yaşam",
+    "title": "Decision fatigue",
+    "trTitle": "Karar yorgunluğu",
+    "en": "Repeated decisions can make it difficult to allocate attention consistently throughout a demanding day. Simplifying routine choices may preserve time for more consequential tasks. However, rigid routines can also reduce flexibility when circumstances unexpectedly change.",
+    "tr": "Tekrarlanan kararlar yoğun bir gün boyunca dikkati tutarlı biçimde dağıtmayı zorlaştırabilir. Rutin seçimleri basitleştirmek daha önemli görevler için zamanı koruyabilir. Ancak katı rutinler koşullar beklenmedik biçimde değiştiğinde esnekliği de azaltabilir."
+  }
+]
