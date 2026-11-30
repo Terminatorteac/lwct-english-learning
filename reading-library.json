@@ -25,34 +25,34 @@
     "id": "read-3",
     "level": "B1",
     "category": "Güncel haber",
-    "title": "Cameras for Titan",
-    "trTitle": "Titan için kameralar",
-    "en": "NASA's Dragonfly team installed and tested seven cameras by the middle of November 2026. The aircraft is being prepared to investigate Titan, Saturn's largest moon. Its cameras will help researchers observe an unfamiliar landscape.",
-    "tr": "NASA'nın Dragonfly ekibi Kasım 2026 ortasına kadar yedi kamerayı kurup test etti. Hava aracı Satürn'ün en büyük uydusu Titan'ı incelemek için hazırlanıyor. Kameraları araştırmacıların yabancı bir manzarayı gözlemlemesine yardımcı olacak.",
-    "date": "2026-11",
-    "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+    "title": "A changing climate",
+    "trTitle": "Değişen iklim",
+    "en": "The WMO published its climate update on 9 November 2026. It reported exceptionally warm conditions across the globe. Scientists use observations from many locations to track these changes.",
+    "tr": "DMÖ 9 Kasım 2026'da iklim güncellemesini yayımladı. Dünya genelinde olağanüstü sıcak koşullar bildirdi. Bilim insanları bu değişimleri izlemek için birçok konumdan gözlemler kullanır.",
+    "date": "2026-11-09",
+    "url": "https://public.wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
   },
   {
     "id": "read-4",
     "level": "B2",
     "category": "Güncel haber",
-    "title": "Contrasting hurricane seasons",
-    "trTitle": "Farklı kasırga mevsimleri",
-    "en": "The WMO reported a quiet Atlantic hurricane season and greater activity in the Pacific in 2026. This contrast is consistent with a strong El Niño, which changes atmospheric conditions across ocean basins. Seasonal patterns do not eliminate the risk of individual dangerous storms.",
-    "tr": "Dünya Meteoroloji Örgütü 2026'da Atlantik'te sakin, Pasifik'te ise daha hareketli bir kasırga mevsimi bildirdi. Bu fark okyanus havzalarındaki atmosfer koşullarını değiştiren güçlü El Niño ile uyumludur. Mevsimsel örüntüler tekil tehlikeli fırtına riskini ortadan kaldırmaz.",
-    "date": "2026-11-30",
-    "url": "https://public.wmo.int/media/news/active-hurricane-season-pacific-contrasts-quiet-atlantic-one"
+    "title": "Climate observations under pressure",
+    "trTitle": "Baskı altındaki iklim gözlemleri",
+    "en": "At COP31, the Global Climate Observing System highlighted gaps in monitoring essential climate variables. Continuous observations underpin forecasts and help governments evaluate adaptation strategies. Maintaining these networks is a long-term responsibility.",
+    "tr": "COP31'de Küresel İklim Gözlem Sistemi temel iklim değişkenlerinin izlenmesindeki boşlukları vurguladı. Sürekli gözlemler tahminleri destekler ve hükümetlerin uyum stratejilerini değerlendirmesine yardımcı olur. Bu ağları sürdürmek uzun vadeli bir sorumluluktur.",
+    "date": "2026-11-09",
+    "url": "https://public.wmo.int/media/update/gcos-highlights-urgent-need-strengthen-climate-observations-cop31"
   },
   {
     "id": "read-5",
     "level": "C1",
     "category": "Güncel haber",
-    "title": "A climate reality check",
-    "trTitle": "İklim vaatlerinin gerçeklik kontrolü",
-    "en": "On 18 November, UN reporting described a new initiative to examine whether climate commitments are being fulfilled. Negotiators still disagreed over finance and the transition away from fossil fuels. The initiative highlights the distinction between diplomatic promises and measurable implementation.",
-    "tr": "18 Kasım'da BM haberleri iklim taahhütlerinin yerine getirilip getirilmediğini inceleyen yeni bir girişimi anlattı. Müzakereciler finansman ve fosil yakıtlardan uzaklaşma konusunda anlaşmazlık yaşamaya devam etti. Girişim diplomatik vaatler ile ölçülebilir uygulama arasındaki farkı vurguluyor.",
-    "date": "2026-11-18",
-    "url": "https://news.un.org/en/story/2026/11/1168833"
+    "title": "From commitments to action",
+    "trTitle": "Taahhütlerden uygulamaya",
+    "en": "At the COP31 leaders' summit on 11 November, UN and WMO representatives called for wider early warning coverage. Their appeal emphasised the difference between making commitments and delivering practical protection. Implementation requires sustained cooperation.",
+    "tr": "11 Kasım'daki COP31 liderler zirvesinde BM ve DMÖ temsilcileri erken uyarı kapsamının genişletilmesi çağrısında bulundu. Çağrıları taahhüt vermek ile uygulamada koruma sağlamak arasındaki farkı vurguladı. Uygulama sürekli iş birliği gerektirir.",
+    "date": "2026-11-11",
+    "url": "https://public.wmo.int/media/news/cop31-leaders-summit-turn-commitments-action"
   },
   {
     "id": "read-6",
@@ -63,18 +63,18 @@
     "en": "According to the WMO's 2026 climate update, 136 countries reported multi-hazard early warning systems in 2025, compared with 56 in 2015. Although this expansion is encouraging, the existence of a system does not by itself demonstrate that warnings reach every vulnerable community. Assessing effectiveness requires attention to communication and response capacity.",
     "tr": "DMÖ'nün 2026 iklim güncellemesine göre 2015'te 56 ülke birden fazla tehlikeye yönelik erken uyarı sistemi bildirirken 2025'te bu sayı 136'ya ulaştı. Bu genişleme umut verici olsa da sistemin varlığı uyarıların her hassas topluluğa ulaştığını tek başına kanıtlamaz. Etkinliği değerlendirmek iletişim ve müdahale kapasitesine dikkat gerektirir.",
     "date": "2026-11-09",
-    "url": "https://public.wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
+    "url": "https://public.wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"
   },
   {
     "id": "read-7",
     "level": "B1",
     "category": "Güncel haber",
-    "title": "Water concerns in the Pacific",
-    "trTitle": "Pasifik'te su kaygıları",
-    "en": "A WMO outlook warns that strengthening El Niño may bring less rain to parts of the western Pacific from November to January. Communities with limited water reserves may face additional pressure. Forecasts can help authorities plan before shortages occur.",
-    "tr": "Bir DMÖ öngörüsü güçlenen El Niño'nun Kasım ile Ocak arasında Batı Pasifik'in bazı kesimlerine daha az yağış getirebileceğini belirtiyor. Sınırlı su rezervi olan topluluklar ek baskıyla karşılaşabilir. Tahminler yetkililerin kıtlık ortaya çıkmadan plan yapmasına yardımcı olabilir.",
-    "date": "2026-11",
-    "url": "https://public.wmo.int/media/news/western-pacific-faces-drier-months-el-nino-strengthens"
+    "title": "El Niño and climate risks",
+    "trTitle": "El Niño ve iklim riskleri",
+    "en": "The WMO's November climate update warned that El Niño could increase the risk of extreme heat, drought and heavy rainfall into 2027. The effects vary by region. Forecasts help communities prepare for possible hazards.",
+    "tr": "DMÖ'nün Kasım iklim güncellemesi El Niño'nun 2027'ye kadar aşırı sıcak, kuraklık ve şiddetli yağış riskini artırabileceği uyarısında bulundu. Etkiler bölgeye göre değişir. Tahminler toplulukların olası tehlikelere hazırlanmasına yardımcı olur.",
+    "date": "2026-11-09",
+    "url": "https://public.wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
   },
   {
     "id": "read-8",
@@ -96,7 +96,7 @@
     "en": "Before COP31, UN reporting drew attention to the financial constraints faced by indebted countries. Governments with limited resources must balance climate protection against education and health expenditure. The debate illustrates why access to finance matters as much as access to technology.",
     "tr": "COP31 öncesinde BM haberleri borçlu ülkelerin karşılaştığı mali kısıtlamalara dikkat çekti. Sınırlı kaynaklara sahip hükümetler iklim koruması ile eğitim ve sağlık harcamaları arasında denge kurmalıdır. Tartışma finansmana erişimin teknolojiye erişim kadar önemli olduğunu gösteriyor.",
     "date": "2026-11-05",
-    "url": "https://www.un.org/en/desa/cop31-explained-whats-at-stake-at-this-years-un-climate-summit"
+    "url": "https://www.un.org/en/desa/cop31-explained-whats-at-stake-at-this-years-un-climate-summit?trk=article-ssr-frontend-pulse_little-text-block"
   },
   {
     "id": "read-10",
@@ -107,7 +107,7 @@
     "en": "NASA reported on 17 November 2026 that the NICER telescope had finished its science operations. It studied the universe from the International Space Station. Data from space instruments can remain useful after observations end.",
     "tr": "NASA 17 Kasım 2026'da NICER teleskobunun bilimsel çalışmalarını tamamladığını bildirdi. Uluslararası Uzay İstasyonu'ndan evreni inceledi. Uzay araçlarının verileri gözlemler bittikten sonra da yararlı olabilir.",
     "date": "2026-11-17",
-    "url": "https://www.nasa.gov/directorates/space-operations/space-operations-news/"
+    "url": "https://www.nasa.gov/missions/station/nicer-status-updates/"
   },
   {
     "id": "read-11",
